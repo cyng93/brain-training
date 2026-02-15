@@ -1,0 +1,1452 @@
+1
+00:00:01,040 --> 00:00:06,240
+I'd now like to give you a little guided
+
+2
+00:00:03,200 --> 00:00:07,839
+tour of my own personal PAR setup. I'm
+
+3
+00:00:06,240 --> 00:00:09,920
+going to be showing you all of this in
+
+4
+00:00:07,839 --> 00:00:11,840
+Evernote, which is the day-to-day
+
+5
+00:00:09,920 --> 00:00:13,679
+note-taking app that I use and have used
+
+6
+00:00:11,840 --> 00:00:16,480
+for years. So, as you can see here, I've
+
+7
+00:00:13,679 --> 00:00:19,279
+opened up the app on my laptop computer.
+
+8
+00:00:16,480 --> 00:00:21,119
+And I'll start with the notebook screen.
+
+9
+00:00:19,279 --> 00:00:23,039
+Notebooks is what Evernote calls
+
+10
+00:00:21,119 --> 00:00:24,240
+folders. So, in most other note-taking
+
+11
+00:00:23,039 --> 00:00:26,160
+apps, these are going to be called
+
+12
+00:00:24,240 --> 00:00:27,840
+folders. And I want to start with the
+
+13
+00:00:26,160 --> 00:00:29,359
+bird's eye view of what are the
+
+14
+00:00:27,840 --> 00:00:31,199
+different pair of folders that I have.
+
+15
+00:00:29,359 --> 00:00:33,440
+First of all, you can see that I have,
+
+16
+00:00:31,199 --> 00:00:36,399
+of course, the four top level pair of
+
+17
+00:00:33,440 --> 00:00:38,239
+folders, projects, areas, resources, and
+
+18
+00:00:36,399 --> 00:00:39,680
+archives. I include this little number
+
+19
+00:00:38,239 --> 00:00:41,280
+at the beginning so that when they're
+
+20
+00:00:39,680 --> 00:00:43,200
+sorted alphabetically, they are
+
+21
+00:00:41,280 --> 00:00:44,719
+presented in order from most actionable
+
+22
+00:00:43,200 --> 00:00:46,079
+to least actionable. The other thing I
+
+23
+00:00:44,719 --> 00:00:48,559
+want you to notice before we get into
+
+24
+00:00:46,079 --> 00:00:50,960
+these is this number in parenthesis,
+
+25
+00:00:48,559 --> 00:00:53,120
+which tells me how many project folders
+
+26
+00:00:50,960 --> 00:00:57,120
+I have, and so on. So you can see here I
+
+27
+00:00:53,120 --> 00:01:00,559
+have 12 active projects, 37 areas, 47
+
+28
+00:00:57,120 --> 00:01:02,640
+resources, and 261 archives. Now, right
+
+29
+00:01:00,559 --> 00:01:05,199
+off the bat, that might seem like a
+
+30
+00:01:02,640 --> 00:01:07,600
+truly absurd number, especially this
+
+31
+00:01:05,199 --> 00:01:10,080
+261. But this is where it's so important
+
+32
+00:01:07,600 --> 00:01:12,159
+that PRA is organized in terms of
+
+33
+00:01:10,080 --> 00:01:14,640
+different levels of actionability. On a
+
+34
+00:01:12,159 --> 00:01:17,360
+day-to-day level, most days, most of the
+
+35
+00:01:14,640 --> 00:01:19,280
+week, I'm only really looking at my 12
+
+36
+00:01:17,360 --> 00:01:20,880
+active projects and that's it. Once in a
+
+37
+00:01:19,280 --> 00:01:23,280
+while, maybe every two weeks or every
+
+38
+00:01:20,880 --> 00:01:25,360
+month, I might open up areas to have a
+
+39
+00:01:23,280 --> 00:01:27,840
+slightly longer term perspective. Even
+
+40
+00:01:25,360 --> 00:01:29,680
+less often, I open up resources and the
+
+41
+00:01:27,840 --> 00:01:32,000
+archives, which has the vast majority of
+
+42
+00:01:29,680 --> 00:01:33,680
+my folders. I only look in there when
+
+43
+00:01:32,000 --> 00:01:35,280
+I'm looking for something from the past
+
+44
+00:01:33,680 --> 00:01:37,520
+that I want to reuse. And then, of
+
+45
+00:01:35,280 --> 00:01:38,960
+course, I have my inbox where new items
+
+46
+00:01:37,520 --> 00:01:40,640
+come in during the week. There's only
+
+47
+00:01:38,960 --> 00:01:43,200
+nine notes there, which is how many I
+
+48
+00:01:40,640 --> 00:01:45,200
+typically create in a average week, and
+
+49
+00:01:43,200 --> 00:01:47,759
+we'll get to that later. Let's go down
+
+50
+00:01:45,200 --> 00:01:50,159
+one level of specificity and look at
+
+51
+00:01:47,759 --> 00:01:52,320
+what actually are these subfolders
+
+52
+00:01:50,159 --> 00:01:54,560
+within Perah. So, what I can do is click
+
+53
+00:01:52,320 --> 00:01:57,439
+this little triangle which will show me
+
+54
+00:01:54,560 --> 00:01:59,280
+what are the project specific folders
+
+55
+00:01:57,439 --> 00:02:00,799
+that I have within my note-taking app.
+
+56
+00:01:59,280 --> 00:02:02,880
+There's a few things to notice here.
+
+57
+00:02:00,799 --> 00:02:05,200
+First of all, notice as I said before,
+
+58
+00:02:02,880 --> 00:02:07,119
+there are 12 projects. That is a pretty
+
+59
+00:02:05,200 --> 00:02:08,959
+average number. It's enough that I can
+
+60
+00:02:07,119 --> 00:02:10,640
+see them all on one screen. As you can
+
+61
+00:02:08,959 --> 00:02:12,560
+see here, I don't have to keep scrolling
+
+62
+00:02:10,640 --> 00:02:14,560
+and scrolling. But there's also enough
+
+63
+00:02:12,560 --> 00:02:16,400
+of them that if I get blocked on one
+
+64
+00:02:14,560 --> 00:02:17,760
+thing, I can just turn my attention to
+
+65
+00:02:16,400 --> 00:02:19,120
+something else and always be making
+
+66
+00:02:17,760 --> 00:02:20,720
+progress in something that's important
+
+67
+00:02:19,120 --> 00:02:22,560
+to me. The second thing to notice is
+
+68
+00:02:20,720 --> 00:02:24,720
+that I really pay attention to the
+
+69
+00:02:22,560 --> 00:02:26,480
+titles of these things. The name of a
+
+70
+00:02:24,720 --> 00:02:28,640
+project is actually very significant.
+
+71
+00:02:26,480 --> 00:02:31,200
+What something is called tells you quite
+
+72
+00:02:28,640 --> 00:02:34,239
+a bit about it. So I try in each case to
+
+73
+00:02:31,200 --> 00:02:36,800
+come up with a short, succinct, but also
+
+74
+00:02:34,239 --> 00:02:38,879
+highly distinctive and unique name for
+
+75
+00:02:36,800 --> 00:02:40,800
+what this project is. especially
+
+76
+00:02:38,879 --> 00:02:43,280
+important considering that I'm going to
+
+77
+00:02:40,800 --> 00:02:44,640
+be using that exact name across all the
+
+78
+00:02:43,280 --> 00:02:46,319
+different platforms where I keep
+
+79
+00:02:44,640 --> 00:02:47,840
+information related to each one of these
+
+80
+00:02:46,319 --> 00:02:49,840
+projects. I even like to include a
+
+81
+00:02:47,840 --> 00:02:52,720
+little emoji which I'll also use across
+
+82
+00:02:49,840 --> 00:02:55,120
+every platform so that my mind learns to
+
+83
+00:02:52,720 --> 00:02:57,040
+recognize that emoji wherever I
+
+84
+00:02:55,120 --> 00:03:00,319
+encounter that project. The third thing
+
+85
+00:02:57,040 --> 00:03:02,319
+to notice is this number in parenthesis
+
+86
+00:03:00,319 --> 00:03:05,040
+after each project folder. That number
+
+87
+00:03:02,319 --> 00:03:07,760
+indicates how many notes are inside that
+
+88
+00:03:05,040 --> 00:03:10,000
+folder and you can see them once I click
+
+89
+00:03:07,760 --> 00:03:11,920
+on these toggles. And the reason I point
+
+90
+00:03:10,000 --> 00:03:14,400
+this out is I want you to notice how
+
+91
+00:03:11,920 --> 00:03:16,400
+much variation there is in the number of
+
+92
+00:03:14,400 --> 00:03:18,319
+notes that a given project contains.
+
+93
+00:03:16,400 --> 00:03:20,560
+Many of my projects such as this weekend
+
+94
+00:03:18,319 --> 00:03:21,680
+retreat that I'm organizing, the new
+
+95
+00:03:20,560 --> 00:03:23,920
+version of the course that you're
+
+96
+00:03:21,680 --> 00:03:26,640
+watching right now or a blog post I'm
+
+97
+00:03:23,920 --> 00:03:28,800
+writing on the power of messiness only
+
+98
+00:03:26,640 --> 00:03:30,720
+have a single note. And that should
+
+99
+00:03:28,800 --> 00:03:32,879
+actually be quite common. Many projects,
+
+100
+00:03:30,720 --> 00:03:34,959
+especially if you keep them tightly
+
+101
+00:03:32,879 --> 00:03:36,879
+scoped and small like I recommend, might
+
+102
+00:03:34,959 --> 00:03:38,799
+only have one or two or three notes that
+
+103
+00:03:36,879 --> 00:03:41,360
+are needed to move them forward. Less
+
+104
+00:03:38,799 --> 00:03:43,680
+common is larger projects such as the
+
+105
+00:03:41,360 --> 00:03:46,080
+launch of my book in Brazil or a new
+
+106
+00:03:43,680 --> 00:03:48,000
+workshop on AI that I'm developing or my
+
+107
+00:03:46,080 --> 00:03:49,680
+notes on my coaching calls over more
+
+108
+00:03:48,000 --> 00:03:52,560
+than a year. Those tend to be the more
+
+109
+00:03:49,680 --> 00:03:54,640
+unusual projects that require one or two
+
+110
+00:03:52,560 --> 00:03:56,400
+or even three dozen notes uh with
+
+111
+00:03:54,640 --> 00:03:58,400
+information related to them. So, we've
+
+112
+00:03:56,400 --> 00:04:01,040
+now covered two levels. the top level
+
+113
+00:03:58,400 --> 00:04:03,200
+four parapholders, the specific folders
+
+114
+00:04:01,040 --> 00:04:05,599
+within the projects folder. But now,
+
+115
+00:04:03,200 --> 00:04:07,920
+let's go one level deeper to the third
+
+116
+00:04:05,599 --> 00:04:09,599
+and final layer, which is the actual
+
+117
+00:04:07,920 --> 00:04:11,280
+content of the notes. So, I'm going to
+
+118
+00:04:09,599 --> 00:04:13,040
+choose one of my projects here. This is
+
+119
+00:04:11,280 --> 00:04:15,040
+actually a workshop that I'm developing
+
+120
+00:04:13,040 --> 00:04:16,479
+teaching people how to use AI tools. So,
+
+121
+00:04:15,040 --> 00:04:18,400
+I'm going to click into that. And what
+
+122
+00:04:16,479 --> 00:04:20,720
+you see here is my research. To me,
+
+123
+00:04:18,400 --> 00:04:23,040
+research is simply saving excerpts,
+
+124
+00:04:20,720 --> 00:04:25,040
+highlights, quotes, ideas, facts,
+
+125
+00:04:23,040 --> 00:04:27,199
+statistics from the reading I do and the
+
+126
+00:04:25,040 --> 00:04:29,680
+content I consume. What you see here are
+
+127
+00:04:27,199 --> 00:04:31,600
+23 notes with my research on the
+
+128
+00:04:29,680 --> 00:04:34,160
+emerging artificial intelligence
+
+129
+00:04:31,600 --> 00:04:36,400
+revolution. So there are excerpts from
+
+130
+00:04:34,160 --> 00:04:38,400
+articles I've read, different tools such
+
+131
+00:04:36,400 --> 00:04:40,320
+as chat PDF that I'm wanting to
+
+132
+00:04:38,400 --> 00:04:42,160
+experiment with, examples of prompts
+
+133
+00:04:40,320 --> 00:04:43,919
+that I can use, all sorts of different
+
+134
+00:04:42,160 --> 00:04:45,919
+things that I can use for my own
+
+135
+00:04:43,919 --> 00:04:47,280
+understanding and awareness or if I
+
+136
+00:04:45,919 --> 00:04:48,800
+wanted to create some sort of training
+
+137
+00:04:47,280 --> 00:04:51,360
+or workshop, they'd be especially
+
+138
+00:04:48,800 --> 00:04:53,840
+valuable. Notice that what ties together
+
+139
+00:04:51,360 --> 00:04:55,840
+each of these notes is not just some
+
+140
+00:04:53,840 --> 00:04:57,840
+vague topic such as artificial
+
+141
+00:04:55,840 --> 00:04:59,600
+intelligence, which is far too broad to
+
+142
+00:04:57,840 --> 00:05:03,280
+be useful. It's really important that
+
+143
+00:04:59,600 --> 00:05:05,040
+the title of this folder be specific AI
+
+144
+00:05:03,280 --> 00:05:07,600
+workshop that I'm planning on teaching.
+
+145
+00:05:05,040 --> 00:05:09,759
+See how making it specific and concrete
+
+146
+00:05:07,600 --> 00:05:11,840
+gives me a kind of filter. It gives me a
+
+147
+00:05:09,759 --> 00:05:14,160
+way to decide whether something is
+
+148
+00:05:11,840 --> 00:05:16,000
+actually useful and important or just
+
+149
+00:05:14,160 --> 00:05:18,000
+kind of interesting. I have no idea how
+
+150
+00:05:16,000 --> 00:05:20,240
+I'm going to use, for example, a lists
+
+151
+00:05:18,000 --> 00:05:22,000
+of prompts of different kinds of science
+
+152
+00:05:20,240 --> 00:05:23,280
+fiction locations, but there are all
+
+153
+00:05:22,000 --> 00:05:24,639
+sorts of ways that I could eventually
+
+154
+00:05:23,280 --> 00:05:27,280
+use it. I might write my own science
+
+155
+00:05:24,639 --> 00:05:28,880
+fiction story. I might use AI tools to
+
+156
+00:05:27,280 --> 00:05:30,960
+do a piece of writing of some other
+
+157
+00:05:28,880 --> 00:05:33,280
+kind. I might use it to brainstorm
+
+158
+00:05:30,960 --> 00:05:35,440
+different ways of using technology to
+
+159
+00:05:33,280 --> 00:05:38,000
+inspire the imagination. I really can't
+
+160
+00:05:35,440 --> 00:05:40,320
+predict in advance, but having concrete,
+
+161
+00:05:38,000 --> 00:05:41,919
+specific outcome in mind helps me be as
+
+162
+00:05:40,320 --> 00:05:44,400
+specific as I can be. Let's go back to
+
+163
+00:05:41,919 --> 00:05:46,320
+the notebooks view. close the projects
+
+164
+00:05:44,400 --> 00:05:48,479
+folder and take a look at the areas
+
+165
+00:05:46,320 --> 00:05:50,960
+folder. So you can see here I have 37
+
+166
+00:05:48,479 --> 00:05:52,800
+area notebooks or folders. If I open
+
+167
+00:05:50,960 --> 00:05:56,240
+this, you can see they have to do with
+
+168
+00:05:52,800 --> 00:05:59,199
+everything from my car to cooking to our
+
+169
+00:05:56,240 --> 00:06:01,280
+daughter to my personal finances. Uh all
+
+170
+00:05:59,199 --> 00:06:02,960
+the folders you see with FL at the
+
+171
+00:06:01,280 --> 00:06:04,479
+beginning stands for Forte Labs, my
+
+172
+00:06:02,960 --> 00:06:07,280
+company. So these are all my work
+
+173
+00:06:04,479 --> 00:06:10,400
+rellated areas such as administration,
+
+174
+00:06:07,280 --> 00:06:12,800
+content, financial, legal, marketing,
+
+175
+00:06:10,400 --> 00:06:15,039
+HR, and then down here I have my health,
+
+176
+00:06:12,800 --> 00:06:17,360
+our home, my wife, my personal
+
+177
+00:06:15,039 --> 00:06:19,440
+development. Really every aspect of my
+
+178
+00:06:17,360 --> 00:06:21,199
+life that I can think of or that I have
+
+179
+00:06:19,440 --> 00:06:23,360
+any information related to can be found
+
+180
+00:06:21,199 --> 00:06:25,280
+here in my areas. If I click on the
+
+181
+00:06:23,360 --> 00:06:27,199
+cooking folder, for example, probably
+
+182
+00:06:25,280 --> 00:06:28,720
+not a surprise, you'll find all sorts of
+
+183
+00:06:27,199 --> 00:06:30,720
+recipes that I've tried cooking in the
+
+184
+00:06:28,720 --> 00:06:33,199
+past. So this was a wonderful shrimp and
+
+185
+00:06:30,720 --> 00:06:34,800
+bay scallops recipe. Here was a
+
+186
+00:06:33,199 --> 00:06:36,720
+grapefruit salad that I brought to a
+
+187
+00:06:34,800 --> 00:06:39,360
+party. This is even a snapshot of some
+
+188
+00:06:36,720 --> 00:06:40,639
+of the wines that my parents who are far
+
+189
+00:06:39,360 --> 00:06:42,720
+more knowledgeable about wines
+
+190
+00:06:40,639 --> 00:06:44,639
+recommended that I purchase. So, these
+
+191
+00:06:42,720 --> 00:06:46,639
+are just little bits of content, little
+
+192
+00:06:44,639 --> 00:06:49,039
+ideas, little recipes, little
+
+193
+00:06:46,639 --> 00:06:51,280
+suggestions, all related to this aspect
+
+194
+00:06:49,039 --> 00:06:53,680
+of my life, which is cooking. Let's go
+
+195
+00:06:51,280 --> 00:06:55,360
+back to notebooks, close areas, and take
+
+196
+00:06:53,680 --> 00:06:58,000
+a look at resources. You can see there's
+
+197
+00:06:55,360 --> 00:06:59,840
+47 resource folders. This is even more
+
+198
+00:06:58,000 --> 00:07:01,599
+than areas, but that's really fine
+
+199
+00:06:59,840 --> 00:07:03,919
+because I'm not looking in here too
+
+200
+00:07:01,599 --> 00:07:06,240
+often. Resources is really a catch-all
+
+201
+00:07:03,919 --> 00:07:08,880
+for everything else in the world that
+
+202
+00:07:06,240 --> 00:07:10,479
+I'm interested in, curious about, or
+
+203
+00:07:08,880 --> 00:07:12,880
+learning about. So, everything from
+
+204
+00:07:10,479 --> 00:07:15,680
+books and writing to business and
+
+205
+00:07:12,880 --> 00:07:18,319
+strategy to climate change to design to
+
+206
+00:07:15,680 --> 00:07:20,800
+generosity to knowledge management,
+
+207
+00:07:18,319 --> 00:07:22,720
+languages, this is the the full library
+
+208
+00:07:20,800 --> 00:07:24,960
+of content that I have ever found
+
+209
+00:07:22,720 --> 00:07:27,039
+interesting or relevant. So if we look
+
+210
+00:07:24,960 --> 00:07:29,759
+here in neuroscience and memory, you can
+
+211
+00:07:27,039 --> 00:07:32,000
+see there's only two notes. It's not a
+
+212
+00:07:29,759 --> 00:07:34,639
+massive trove of research. It's just a
+
+213
+00:07:32,000 --> 00:07:36,800
+couple small quite succinct sources that
+
+214
+00:07:34,639 --> 00:07:39,039
+I found interesting for understanding
+
+215
+00:07:36,800 --> 00:07:40,240
+neuroscience. I'll go back here and if
+
+216
+00:07:39,039 --> 00:07:41,680
+we look in one that is a bit more
+
+217
+00:07:40,240 --> 00:07:44,880
+voluminous such as culture and
+
+218
+00:07:41,680 --> 00:07:48,000
+creativity. You can see when I reveal
+
+219
+00:07:44,880 --> 00:07:51,759
+this extra column here that these go all
+
+220
+00:07:48,000 --> 00:07:55,039
+the way back to 2014. This is almost a
+
+221
+00:07:51,759 --> 00:07:57,520
+decade worth of notes and content that I
+
+222
+00:07:55,039 --> 00:07:58,720
+have captured related to one of my top
+
+223
+00:07:57,520 --> 00:08:00,639
+interests, which is culture and
+
+224
+00:07:58,720 --> 00:08:03,039
+creativity. Imagine the value, the
+
+225
+00:08:00,639 --> 00:08:04,960
+priceless value of having so much
+
+226
+00:08:03,039 --> 00:08:07,039
+knowledge and information that is not
+
+227
+00:08:04,960 --> 00:08:09,440
+just something anyone has access to, but
+
+228
+00:08:07,039 --> 00:08:12,080
+something that is unique to me and how I
+
+229
+00:08:09,440 --> 00:08:13,840
+view the world. We have one more parah
+
+230
+00:08:12,080 --> 00:08:16,639
+notebook to look in. I'm going to close
+
+231
+00:08:13,840 --> 00:08:18,639
+that and open up the archive. So, this
+
+232
+00:08:16,639 --> 00:08:20,639
+starts to get very extensive because
+
+233
+00:08:18,639 --> 00:08:22,720
+this is essentially almost everything
+
+234
+00:08:20,639 --> 00:08:24,560
+that I've done in the past decade plus
+
+235
+00:08:22,720 --> 00:08:26,720
+of my life. Everything from past year's
+
+236
+00:08:24,560 --> 00:08:29,360
+taxes, little projects I've run as part
+
+237
+00:08:26,720 --> 00:08:31,520
+of my business to old apartments to
+
+238
+00:08:29,360 --> 00:08:34,000
+previous clients that I've had to
+
+239
+00:08:31,520 --> 00:08:36,719
+infographics that I've created to trips
+
+240
+00:08:34,000 --> 00:08:39,039
+that I've made to financial projects
+
+241
+00:08:36,719 --> 00:08:40,959
+that I've completed to trips that I
+
+242
+00:08:39,039 --> 00:08:42,640
+wanted to take but didn't end up taking.
+
+243
+00:08:40,959 --> 00:08:44,800
+As you can see here, it says zero after
+
+244
+00:08:42,640 --> 00:08:47,040
+Costa Rica. Uh, it's really almost like
+
+245
+00:08:44,800 --> 00:08:49,360
+a combination of my portfolio, my
+
+246
+00:08:47,040 --> 00:08:50,880
+resume, just an archive of all my past
+
+247
+00:08:49,360 --> 00:08:52,720
+experience, not just as a professional,
+
+248
+00:08:50,880 --> 00:08:54,959
+but as a human being. Anytime I'm
+
+249
+00:08:52,720 --> 00:08:56,800
+curious about revisiting or reflecting
+
+250
+00:08:54,959 --> 00:08:59,279
+on or learning about something in my
+
+251
+00:08:56,800 --> 00:09:01,200
+past, I can be sure that it has
+
+252
+00:08:59,279 --> 00:09:02,880
+something interesting to offer here in
+
+253
+00:09:01,200 --> 00:09:04,640
+the archives. And where this is really
+
+254
+00:09:02,880 --> 00:09:06,320
+the most relevant is if I'm starting a
+
+255
+00:09:04,640 --> 00:09:08,000
+new project. For example, if we were to
+
+256
+00:09:06,320 --> 00:09:10,160
+consult with a company on how to
+
+257
+00:09:08,000 --> 00:09:12,720
+implement PKM, personal knowledge
+
+258
+00:09:10,160 --> 00:09:14,800
+management inside Microsoft products. I
+
+259
+00:09:12,720 --> 00:09:16,160
+once worked on a resource guide for
+
+260
+00:09:14,800 --> 00:09:18,000
+Microsoft OneNote, which is a
+
+261
+00:09:16,160 --> 00:09:20,080
+note-taking app. I've since forgotten
+
+262
+00:09:18,000 --> 00:09:22,320
+most of that knowledge. But if I go in
+
+263
+00:09:20,080 --> 00:09:24,800
+here and I see some of these old notes,
+
+264
+00:09:22,320 --> 00:09:26,240
+I'll have just a few short reminders of
+
+265
+00:09:24,800 --> 00:09:27,600
+things that I found interesting and
+
+266
+00:09:26,240 --> 00:09:29,519
+valuable. I also want to show you what
+
+267
+00:09:27,600 --> 00:09:31,600
+this looks like in my local storage on
+
+268
+00:09:29,519 --> 00:09:33,279
+my own computer. So, if I open up my
+
+269
+00:09:31,600 --> 00:09:35,120
+documents folder, as you can see here,
+
+270
+00:09:33,279 --> 00:09:36,399
+there's the exact same categories. I
+
+271
+00:09:35,120 --> 00:09:39,200
+don't have to come up with a whole new
+
+272
+00:09:36,399 --> 00:09:41,440
+organizational scheme. If I open up the
+
+273
+00:09:39,200 --> 00:09:44,000
+projects folder here, you can see many
+
+274
+00:09:41,440 --> 00:09:46,240
+of the same projects. They mirror what
+
+275
+00:09:44,000 --> 00:09:47,760
+you just saw in my note-taking app. Same
+
+276
+00:09:46,240 --> 00:09:49,519
+thing with areas. Instead of having to
+
+277
+00:09:47,760 --> 00:09:50,959
+come up with a completely new set of
+
+278
+00:09:49,519 --> 00:09:53,680
+areas that have nothing to do with each
+
+279
+00:09:50,959 --> 00:09:56,080
+other, I can keep related kind of
+
+280
+00:09:53,680 --> 00:09:57,600
+content in separate places within the
+
+281
+00:09:56,080 --> 00:09:59,600
+same categories, which are these that
+
+282
+00:09:57,600 --> 00:10:01,760
+you see right here. Here you can see the
+
+283
+00:09:59,600 --> 00:10:03,760
+inbox in my note-taking app. The inbox
+
+284
+00:10:01,760 --> 00:10:06,000
+is simply the default place that new
+
+285
+00:10:03,760 --> 00:10:07,760
+notes go when they're created, unless
+
+286
+00:10:06,000 --> 00:10:09,760
+you send them somewhere else. As you can
+
+287
+00:10:07,760 --> 00:10:11,920
+see here, I have nine notes in my inbox,
+
+288
+00:10:09,760 --> 00:10:13,680
+which is a pretty average number that I
+
+289
+00:10:11,920 --> 00:10:15,279
+would create in a typical week. And it's
+
+290
+00:10:13,680 --> 00:10:17,040
+always very random. You can see here
+
+291
+00:10:15,279 --> 00:10:18,959
+there's everything from prompts that
+
+292
+00:10:17,040 --> 00:10:21,120
+I've been experimenting with in
+
+293
+00:10:18,959 --> 00:10:23,760
+different artificial intelligence tools.
+
+294
+00:10:21,120 --> 00:10:25,760
+uh some notes on a job description for a
+
+295
+00:10:23,760 --> 00:10:28,560
+project manager for the launch of our
+
+296
+00:10:25,760 --> 00:10:30,959
+course and books in Brazil to notes on a
+
+297
+00:10:28,560 --> 00:10:32,560
+book that I've read to some things I've
+
+298
+00:10:30,959 --> 00:10:34,800
+jotted down about different note-taking
+
+299
+00:10:32,560 --> 00:10:36,800
+techniques that I use to even very
+
+300
+00:10:34,800 --> 00:10:38,720
+speculative future things like how I
+
+301
+00:10:36,800 --> 00:10:40,720
+would design a TV show. If you look here
+
+302
+00:10:38,720 --> 00:10:42,800
+in the sidebar, which is this area to
+
+303
+00:10:40,720 --> 00:10:44,480
+the left, it shows the exact same list
+
+304
+00:10:42,800 --> 00:10:46,240
+of projects and areas that we saw
+
+305
+00:10:44,480 --> 00:10:48,640
+previously. So all I really have to do
+
+306
+00:10:46,240 --> 00:10:51,120
+is for each one of these ask for which
+
+307
+00:10:48,640 --> 00:10:52,640
+project is this most relevant and
+
+308
+00:10:51,120 --> 00:10:54,399
+useful. Instead of assuming that this
+
+309
+00:10:52,640 --> 00:10:57,279
+will only be useful in the far off
+
+310
+00:10:54,399 --> 00:10:59,839
+future one day someday I ask myself is
+
+311
+00:10:57,279 --> 00:11:02,320
+there any way that I can use this in the
+
+312
+00:10:59,839 --> 00:11:04,160
+coming days and coming weeks if no if
+
+313
+00:11:02,320 --> 00:11:05,760
+there's no current project that it's
+
+314
+00:11:04,160 --> 00:11:08,000
+related to then I ask the same about
+
+315
+00:11:05,760 --> 00:11:09,760
+areas in which area of my life or work
+
+316
+00:11:08,000 --> 00:11:12,079
+would this help me maintain the standard
+
+317
+00:11:09,760 --> 00:11:15,040
+that I've set. and only then if there is
+
+318
+00:11:12,079 --> 00:11:17,440
+truly no relationship to my current
+
+319
+00:11:15,040 --> 00:11:19,680
+projects and areas do I move down here
+
+320
+00:11:17,440 --> 00:11:22,079
+to the resources. So let's do a few of
+
+321
+00:11:19,680 --> 00:11:24,880
+these together. So if I look at the
+
+322
+00:11:22,079 --> 00:11:27,600
+project manager for our Brazil launch
+
+323
+00:11:24,880 --> 00:11:28,880
+that clearly has a project directly
+
+324
+00:11:27,600 --> 00:11:30,800
+related to it. So I'm just going to get
+
+325
+00:11:28,880 --> 00:11:32,720
+the note, move it over here to the left
+
+326
+00:11:30,800 --> 00:11:37,519
+and let go. These are some notes that I
+
+327
+00:11:32,720 --> 00:11:39,600
+took about the power of intuition.
+
+328
+00:11:37,519 --> 00:11:42,399
+No need to overthink it. no need to use
+
+329
+00:11:39,600 --> 00:11:44,480
+a precise format for titles. Once I've
+
+330
+00:11:42,399 --> 00:11:46,399
+added that title and taken a few moments
+
+331
+00:11:44,480 --> 00:11:48,560
+remembering what this is about, suddenly
+
+332
+00:11:46,399 --> 00:11:50,000
+it's clear that it is most related to
+
+333
+00:11:48,560 --> 00:11:52,160
+this post that I'm writing on the
+
+334
+00:11:50,000 --> 00:11:54,640
+extended mind for my future television
+
+335
+00:11:52,160 --> 00:11:56,640
+show. Uh, no, I don't have any current
+
+336
+00:11:54,640 --> 00:11:58,640
+project I'm working on or really any
+
+337
+00:11:56,640 --> 00:12:01,440
+area. But I think that would essentially
+
+338
+00:11:58,640 --> 00:12:03,360
+be a marketing campaign for our
+
+339
+00:12:01,440 --> 00:12:05,120
+portfolio of second brain products. So,
+
+340
+00:12:03,360 --> 00:12:07,600
+I'm actually going to put it in BASB
+
+341
+00:12:05,120 --> 00:12:09,279
+marketing right here. What that means is
+
+342
+00:12:07,600 --> 00:12:11,279
+the next time I'm looking for some
+
+343
+00:12:09,279 --> 00:12:13,200
+really imaginative blue sky ideas
+
+344
+00:12:11,279 --> 00:12:15,600
+related to marketing, that will be the
+
+345
+00:12:13,200 --> 00:12:17,519
+perfect time and place to revisit my
+
+346
+00:12:15,600 --> 00:12:19,120
+brainstorm on a future television show.
+
+347
+00:12:17,519 --> 00:12:20,880
+So, we've just done a few together. I
+
+348
+00:12:19,120 --> 00:12:23,440
+would take another probably four or five
+
+349
+00:12:20,880 --> 00:12:25,200
+minutes at most to finish filing away
+
+350
+00:12:23,440 --> 00:12:27,279
+these remaining notes. But that is
+
+351
+00:12:25,200 --> 00:12:29,839
+really the core of my weekly review. I
+
+352
+00:12:27,279 --> 00:12:31,440
+take around 5 minutes to just briefly
+
+353
+00:12:29,839 --> 00:12:33,200
+revisit each of the notes that I've
+
+354
+00:12:31,440 --> 00:12:34,480
+saved over the previous week, which is
+
+355
+00:12:33,200 --> 00:12:36,560
+useful in its own right, by the way.
+
+356
+00:12:34,480 --> 00:12:38,399
+It's useful to just have that refresher
+
+357
+00:12:36,560 --> 00:12:39,920
+of what I learned and what knowledge I
+
+358
+00:12:38,399 --> 00:12:41,839
+gained over the past week. And then I
+
+359
+00:12:39,920 --> 00:12:43,440
+just take a couple seconds to add an
+
+360
+00:12:41,839 --> 00:12:44,880
+informative title if it doesn't have one
+
+361
+00:12:43,440 --> 00:12:46,639
+already and then move it into the
+
+362
+00:12:44,880 --> 00:12:49,839
+project area or resource where it's
+
+363
+00:12:46,639 --> 00:12:49,839
+going to be most relevant.
+

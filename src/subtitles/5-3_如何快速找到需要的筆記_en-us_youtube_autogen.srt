@@ -1,0 +1,404 @@
+1
+00:00:01,460 --> 00:00:04,640
+[Music]
+
+2
+00:00:03,040 --> 00:00:07,200
+Once you've created intermediate
+
+3
+00:00:04,640 --> 00:00:09,360
+packets, how can you find and retrieve
+
+4
+00:00:07,200 --> 00:00:11,519
+them when you need to? Here are the four
+
+5
+00:00:09,360 --> 00:00:13,280
+methods for reliably retrieving your
+
+6
+00:00:11,519 --> 00:00:16,000
+previous work. The first retrieval
+
+7
+00:00:13,280 --> 00:00:18,160
+method is search. The search function
+
+8
+00:00:16,000 --> 00:00:20,320
+built into your notes app is incredibly
+
+9
+00:00:18,160 --> 00:00:22,880
+powerful. Searching is where notes apps
+
+10
+00:00:20,320 --> 00:00:25,600
+shine. You don't have to open and then
+
+11
+00:00:22,880 --> 00:00:27,840
+close individual notes one at a time as
+
+12
+00:00:25,600 --> 00:00:30,080
+in traditional word processing. In a
+
+13
+00:00:27,840 --> 00:00:32,880
+sense, every note in your second brain
+
+14
+00:00:30,080 --> 00:00:35,760
+is already open and available, ready to
+
+15
+00:00:32,880 --> 00:00:37,920
+view or interact with in one tap. Search
+
+16
+00:00:35,760 --> 00:00:40,239
+is most useful when you already know
+
+17
+00:00:37,920 --> 00:00:42,239
+more or less what you're looking for, or
+
+18
+00:00:40,239 --> 00:00:44,480
+when you don't have notes saved in a
+
+19
+00:00:42,239 --> 00:00:46,079
+pre-existing folder, especially if
+
+20
+00:00:44,480 --> 00:00:48,719
+you're looking for text. The second
+
+21
+00:00:46,079 --> 00:00:51,039
+retrieval method is browsing. If you set
+
+22
+00:00:48,719 --> 00:00:52,960
+up your Paris system, you have a series
+
+23
+00:00:51,039 --> 00:00:55,440
+of folders for each of your active
+
+24
+00:00:52,960 --> 00:00:58,000
+projects, areas of responsibility,
+
+25
+00:00:55,440 --> 00:01:00,000
+resources, and archives. As powerful as
+
+26
+00:00:58,000 --> 00:01:02,559
+search can be, studies have found that
+
+27
+00:01:00,000 --> 00:01:05,360
+in many situations, people strongly
+
+28
+00:01:02,559 --> 00:01:07,920
+prefer to navigate their file systems
+
+29
+00:01:05,360 --> 00:01:10,159
+manually, scanning for the information
+
+30
+00:01:07,920 --> 00:01:12,960
+they're looking for. Manual navigation
+
+31
+00:01:10,159 --> 00:01:15,439
+gives you control over how you navigate,
+
+32
+00:01:12,960 --> 00:01:17,840
+as well as contextual clues on where to
+
+33
+00:01:15,439 --> 00:01:20,080
+look next. This kind of browsing uses
+
+34
+00:01:17,840 --> 00:01:22,080
+older parts of the brain that developed
+
+35
+00:01:20,080 --> 00:01:24,240
+to navigate physical environments and
+
+36
+00:01:22,080 --> 00:01:26,960
+thus comes to us more naturally. Our
+
+37
+00:01:24,240 --> 00:01:29,439
+third retrieval method is using tags.
+
+38
+00:01:26,960 --> 00:01:31,759
+Tags are small labels you can apply to
+
+39
+00:01:29,439 --> 00:01:34,320
+notes without it mattering where those
+
+40
+00:01:31,759 --> 00:01:36,640
+notes are located. You can then perform
+
+41
+00:01:34,320 --> 00:01:39,119
+a search to see all those notes together
+
+42
+00:01:36,640 --> 00:01:41,280
+at once, pulled from wherever they live
+
+43
+00:01:39,119 --> 00:01:44,000
+in the notes app. The main weakness of
+
+44
+00:01:41,280 --> 00:01:46,320
+folders is that ideas can get siloed
+
+45
+00:01:44,000 --> 00:01:48,479
+from each other, making it hard to spark
+
+46
+00:01:46,320 --> 00:01:51,280
+interesting connections. Tags can
+
+47
+00:01:48,479 --> 00:01:53,600
+overcome this limitation by infusing
+
+48
+00:01:51,280 --> 00:01:55,280
+your second brain with connections,
+
+49
+00:01:53,600 --> 00:01:58,159
+making it easier to see
+
+50
+00:01:55,280 --> 00:02:01,360
+cross-disiplinary themes and patterns
+
+51
+00:01:58,159 --> 00:02:03,680
+that defy simple categories. I don't
+
+52
+00:02:01,360 --> 00:02:06,240
+recommend using tags as your primary
+
+53
+00:02:03,680 --> 00:02:08,959
+organizational system since it takes so
+
+54
+00:02:06,240 --> 00:02:12,239
+much energy to add tags in every note
+
+55
+00:02:08,959 --> 00:02:15,120
+you make. However, tags can come in
+
+56
+00:02:12,239 --> 00:02:17,920
+handy in specific situations when you
+
+57
+00:02:15,120 --> 00:02:20,160
+want to spontaneously gather, connect,
+
+58
+00:02:17,920 --> 00:02:23,520
+and synthesize groups of notes on the
+
+59
+00:02:20,160 --> 00:02:25,920
+fly. Our final retrieval method is pure
+
+60
+00:02:23,520 --> 00:02:28,560
+serendipity. There are moments when the
+
+61
+00:02:25,920 --> 00:02:31,200
+stars align and a connection between
+
+62
+00:02:28,560 --> 00:02:33,120
+ideas jumps out at you like a bolt of
+
+63
+00:02:31,200 --> 00:02:35,760
+lightning. There's no way to plan for
+
+64
+00:02:33,120 --> 00:02:38,160
+these moments, but we can create the
+
+65
+00:02:35,760 --> 00:02:40,400
+ideal conditions for them to happen.
+
+66
+00:02:38,160 --> 00:02:42,720
+This is the main reason we put all kinds
+
+67
+00:02:40,400 --> 00:02:44,720
+of material together jumbled up in our
+
+68
+00:02:42,720 --> 00:02:47,280
+second brain. We're creating this
+
+69
+00:02:44,720 --> 00:02:50,319
+melting pot of creative inputs to
+
+70
+00:02:47,280 --> 00:02:52,879
+maximize the chance that creative output
+
+71
+00:02:50,319 --> 00:02:55,360
+emerges. When I start a project, I'll
+
+72
+00:02:52,879 --> 00:02:56,879
+often look at five or six parapholders
+
+73
+00:02:55,360 --> 00:02:58,560
+just in case they contain something
+
+74
+00:02:56,879 --> 00:03:00,720
+useful. If you're using progressive
+
+75
+00:02:58,560 --> 00:03:02,879
+summarization to distill your notes,
+
+76
+00:03:00,720 --> 00:03:05,440
+it's easy to focus on just the
+
+77
+00:03:02,879 --> 00:03:08,080
+highlighted passages and review lots of
+
+78
+00:03:05,440 --> 00:03:11,280
+notes quickly. I like to save notes with
+
+79
+00:03:08,080 --> 00:03:13,200
+not just text but images and visuals as
+
+80
+00:03:11,280 --> 00:03:15,040
+well which is a powerful way of
+
+81
+00:03:13,200 --> 00:03:17,599
+activating the more intuitive parts of
+
+82
+00:03:15,040 --> 00:03:20,319
+your brain. Finally, consider sharing
+
+83
+00:03:17,599 --> 00:03:22,959
+your ideas with others. Since when you
+
+84
+00:03:20,319 --> 00:03:25,920
+present an idea to another person, their
+
+85
+00:03:22,959 --> 00:03:28,319
+reaction is inherently unpredictable.
+
+86
+00:03:25,920 --> 00:03:31,360
+This creates a natural serendipity that
+
+87
+00:03:28,319 --> 00:03:33,599
+amplifies your notes and ideas and their
+
+88
+00:03:31,360 --> 00:03:36,799
+reaction and feedback can be added to
+
+89
+00:03:33,599 --> 00:03:39,200
+your second brain as a new note or idea
+
+90
+00:03:36,799 --> 00:03:42,080
+to incorporate as an intermediate packet
+
+91
+00:03:39,200 --> 00:03:45,440
+into the next version of your work. In
+
+92
+00:03:42,080 --> 00:03:48,159
+summary, search, browsing, tags, and
+
+93
+00:03:45,440 --> 00:03:50,959
+serendipity are all powerful ways to
+
+94
+00:03:48,159 --> 00:03:53,840
+retrieve the key information you need to
+
+95
+00:03:50,959 --> 00:03:56,799
+combine into new forms of expression,
+
+96
+00:03:53,840 --> 00:03:59,599
+new presentations, writing, products,
+
+97
+00:03:56,799 --> 00:04:01,120
+and services, or fuel for stimulating
+
+98
+00:03:59,599 --> 00:04:03,840
+conversations.
+
+99
+00:04:01,120 --> 00:04:05,900
+This is the power of self-expression
+
+100
+00:04:03,840 --> 00:04:08,020
+using your second brain.
+
+101
+00:04:05,900 --> 00:04:08,020
+[Music]
+

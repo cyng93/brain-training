@@ -1,0 +1,288 @@
+1
+00:00:02,560 --> 00:00:07,040
+Have you ever struggled to remember
+
+2
+00:00:04,480 --> 00:00:09,679
+something super important only to feel
+
+3
+00:00:07,040 --> 00:00:12,080
+it slip away? Maybe you were trying to
+
+4
+00:00:09,679 --> 00:00:14,320
+persuade someone of your point of view,
+
+5
+00:00:12,080 --> 00:00:16,720
+but couldn't bring up the crucial facts
+
+6
+00:00:14,320 --> 00:00:19,199
+or had a flash of insight while driving
+
+7
+00:00:16,720 --> 00:00:21,119
+only to completely forget the idea when
+
+8
+00:00:19,199 --> 00:00:23,359
+you arrived at your destination? Be
+
+9
+00:00:21,119 --> 00:00:26,240
+honest. How often have you struggled to
+
+10
+00:00:23,359 --> 00:00:28,320
+recall even one useful takeaway from a
+
+11
+00:00:26,240 --> 00:00:31,519
+book or article you read in the past?
+
+12
+00:00:28,320 --> 00:00:33,600
+Look, sometimes our memory fails us with
+
+13
+00:00:31,519 --> 00:00:36,640
+the amount of information we have access
+
+14
+00:00:33,600 --> 00:00:40,239
+to today. Honestly, it's set up to fail.
+
+15
+00:00:36,640 --> 00:00:43,360
+We get inundated every day with all
+
+16
+00:00:40,239 --> 00:00:46,480
+kinds of information, so much advice
+
+17
+00:00:43,360 --> 00:00:49,120
+promising to make us smarter, healthier,
+
+18
+00:00:46,480 --> 00:00:51,760
+and happier. We consume countless books
+
+19
+00:00:49,120 --> 00:00:53,760
+and podcasts and articles and videos,
+
+20
+00:00:51,760 --> 00:00:55,760
+more than we could absorb. And the worst
+
+21
+00:00:53,760 --> 00:00:58,320
+part is out of all the knowledge we've
+
+22
+00:00:55,760 --> 00:01:00,800
+learned among the many great ideas we've
+
+23
+00:00:58,320 --> 00:01:02,960
+had, how many of those have we forgotten
+
+24
+00:01:00,800 --> 00:01:04,239
+before we even had a chance to do
+
+25
+00:01:02,960 --> 00:01:06,159
+something with them? What you'll be
+
+26
+00:01:04,239 --> 00:01:08,960
+learning in this course is how to build
+
+27
+00:01:06,159 --> 00:01:10,720
+a second brain, a personal knowledge
+
+28
+00:01:08,960 --> 00:01:12,640
+management system like the one I
+
+29
+00:01:10,720 --> 00:01:14,960
+developed through years of my own
+
+30
+00:01:12,640 --> 00:01:17,680
+mistakes and struggles. What started off
+
+31
+00:01:14,960 --> 00:01:19,439
+as meticulously taking digital notes to
+
+32
+00:01:17,680 --> 00:01:22,159
+address my own health and memory
+
+33
+00:01:19,439 --> 00:01:24,720
+problems later blossomed into a system
+
+34
+00:01:22,159 --> 00:01:26,960
+that today helps people harness the full
+
+35
+00:01:24,720 --> 00:01:28,880
+potential of what they know. Okay, time
+
+36
+00:01:26,960 --> 00:01:31,680
+for some proper introductions. I'm
+
+37
+00:01:28,880 --> 00:01:34,960
+Thiago Forte. This course is the most
+
+38
+00:01:31,680 --> 00:01:37,680
+succinct distilled version of everything
+
+39
+00:01:34,960 --> 00:01:40,400
+I've learned from over 10 years of
+
+40
+00:01:37,680 --> 00:01:42,400
+studying, experimenting, and teaching
+
+41
+00:01:40,400 --> 00:01:44,560
+the practice of knowledge management.
+
+42
+00:01:42,400 --> 00:01:46,640
+I'll draw on my experience teaching
+
+43
+00:01:44,560 --> 00:01:48,320
+thousands of students from around the
+
+44
+00:01:46,640 --> 00:01:50,399
+world, consulting with some of the
+
+45
+00:01:48,320 --> 00:01:52,560
+world's most influential companies and
+
+46
+00:01:50,399 --> 00:01:54,399
+publishing a best-selling book of the
+
+47
+00:01:52,560 --> 00:01:56,880
+same name. Having a second brain of your
+
+48
+00:01:54,399 --> 00:01:58,880
+own will help you find anything you've
+
+49
+00:01:56,880 --> 00:02:01,119
+learned or thought about in seconds.
+
+50
+00:01:58,880 --> 00:02:03,759
+Organize your knowledge to move your
+
+51
+00:02:01,119 --> 00:02:06,640
+goals forward more consistently. Save
+
+52
+00:02:03,759 --> 00:02:09,119
+your best thinking. Connect ideas and
+
+53
+00:02:06,640 --> 00:02:11,280
+notice patterns across different areas
+
+54
+00:02:09,119 --> 00:02:14,239
+of your life so you can work and live
+
+55
+00:02:11,280 --> 00:02:16,480
+better. Turn work off and relax knowing
+
+56
+00:02:14,239 --> 00:02:19,120
+you have a trusted system keeping track
+
+57
+00:02:16,480 --> 00:02:22,239
+of all the details. Spend more time
+
+58
+00:02:19,120 --> 00:02:24,239
+doing the best, most creative work you
+
+59
+00:02:22,239 --> 00:02:26,640
+are capable of. Whether you call it a
+
+60
+00:02:24,239 --> 00:02:28,400
+note-taking system, a knowledge base, or
+
+61
+00:02:26,640 --> 00:02:30,480
+a digital brain like some of my
+
+62
+00:02:28,400 --> 00:02:33,120
+students, or a second brain like I do,
+
+63
+00:02:30,480 --> 00:02:36,080
+what we're creating is a digital archive
+
+64
+00:02:33,120 --> 00:02:38,400
+of your most valuable memories, ideas,
+
+65
+00:02:36,080 --> 00:02:41,040
+and knowledge. Once you have all your
+
+66
+00:02:38,400 --> 00:02:43,280
+best knowledge in one easy to access
+
+67
+00:02:41,040 --> 00:02:45,680
+place, you can use it to help you do
+
+68
+00:02:43,280 --> 00:02:47,840
+your job better, grow your business, or
+
+69
+00:02:45,680 --> 00:02:50,400
+just manage your daily life without
+
+70
+00:02:47,840 --> 00:02:52,800
+having to keep every detail in your
+
+71
+00:02:50,400 --> 00:02:55,200
+head. like a personal library in your
+
+72
+00:02:52,800 --> 00:02:55,200
+pocket.
+

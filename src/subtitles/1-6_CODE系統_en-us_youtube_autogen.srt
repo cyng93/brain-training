@@ -1,0 +1,416 @@
+1
+00:00:01,510 --> 00:00:05,440
+[Music]
+
+2
+00:00:02,639 --> 00:00:08,559
+All right, we're ready to dig into how
+
+3
+00:00:05,440 --> 00:00:10,960
+to use your digital notes app. I
+
+4
+00:00:08,559 --> 00:00:14,080
+previously told you that your choice of
+
+5
+00:00:10,960 --> 00:00:17,359
+notes app is not as important as how you
+
+6
+00:00:14,080 --> 00:00:19,600
+use it. So, let's talk about the best
+
+7
+00:00:17,359 --> 00:00:22,160
+way to use it. The method I've developed
+
+8
+00:00:19,600 --> 00:00:25,039
+over many years, which I'd like to teach
+
+9
+00:00:22,160 --> 00:00:28,800
+you now, is called code, which stands
+
+10
+00:00:25,039 --> 00:00:31,840
+for capture, organize, distill, and
+
+11
+00:00:28,800 --> 00:00:34,160
+express. Together, these four principles
+
+12
+00:00:31,840 --> 00:00:36,880
+form the backbone of the creative
+
+13
+00:00:34,160 --> 00:00:39,360
+process. They're the pillars of how you
+
+14
+00:00:36,880 --> 00:00:41,440
+utilize your second brain and reflect
+
+15
+00:00:39,360 --> 00:00:44,800
+how successful individuals through the
+
+16
+00:00:41,440 --> 00:00:47,520
+ages, artists, writers, and creatives of
+
+17
+00:00:44,800 --> 00:00:50,079
+all kinds accomplished great things.
+
+18
+00:00:47,520 --> 00:00:52,239
+Digital notes app or no. Here's how each
+
+19
+00:00:50,079 --> 00:00:54,239
+step of code works. Once I share the
+
+20
+00:00:52,239 --> 00:00:57,120
+basics, we'll spend some time digging
+
+21
+00:00:54,239 --> 00:01:00,160
+into each one in depth using specific
+
+22
+00:00:57,120 --> 00:01:02,719
+note-taking apps as examples. First is
+
+23
+00:01:00,160 --> 00:01:05,680
+capture. The essence of capturing
+
+24
+00:01:02,719 --> 00:01:08,400
+information in your notes app is to keep
+
+25
+00:01:05,680 --> 00:01:11,200
+what resonates. You want it to be as
+
+26
+00:01:08,400 --> 00:01:14,640
+easy as possible to capture just the
+
+27
+00:01:11,200 --> 00:01:16,720
+ideas and insights you find personally
+
+28
+00:01:14,640 --> 00:01:18,720
+noteworthy or interesting. Keep what
+
+29
+00:01:16,720 --> 00:01:21,040
+resonates with you and leave the rest
+
+30
+00:01:18,720 --> 00:01:23,439
+behind. To do this effectively, you need
+
+31
+00:01:21,040 --> 00:01:26,240
+to understand how to get information
+
+32
+00:01:23,439 --> 00:01:28,880
+into your chosen note-taking app. how to
+
+33
+00:01:26,240 --> 00:01:30,560
+use what I call your capture toolkit.
+
+34
+00:01:28,880 --> 00:01:32,720
+We'll talk more about that later. But
+
+35
+00:01:30,560 --> 00:01:35,759
+even more importantly, you need to
+
+36
+00:01:32,720 --> 00:01:38,240
+develop your sensitivity to resonance.
+
+37
+00:01:35,759 --> 00:01:41,119
+This means turning up the volume on your
+
+38
+00:01:38,240 --> 00:01:43,759
+intuition and being aware when a piece
+
+39
+00:01:41,119 --> 00:01:46,560
+of information you encounter makes your
+
+40
+00:01:43,759 --> 00:01:48,640
+eyes widen or your heartbeat faster or
+
+41
+00:01:46,560 --> 00:01:50,960
+gives you goosebumps. You want to follow
+
+42
+00:01:48,640 --> 00:01:53,360
+these natural instincts about what is
+
+43
+00:01:50,960 --> 00:01:55,600
+relevant and important so that when you
+
+44
+00:01:53,360 --> 00:01:57,840
+return to your second brain, it contains
+
+45
+00:01:55,600 --> 00:02:00,320
+only insights that are meaningful to
+
+46
+00:01:57,840 --> 00:02:02,159
+you, the ones that captivated you in the
+
+47
+00:02:00,320 --> 00:02:04,719
+first place. The second principle of
+
+48
+00:02:02,159 --> 00:02:06,560
+code is organize. We need to organize
+
+49
+00:02:04,719 --> 00:02:09,039
+our notes if we want to find them again
+
+50
+00:02:06,560 --> 00:02:12,000
+and use them effectively. But our goal
+
+51
+00:02:09,039 --> 00:02:14,480
+is to organize them only minimally. We
+
+52
+00:02:12,000 --> 00:02:16,560
+want the least amount of organizing we
+
+53
+00:02:14,480 --> 00:02:19,200
+can get away with while still being able
+
+54
+00:02:16,560 --> 00:02:20,959
+to find what we need quickly. I'll teach
+
+55
+00:02:19,200 --> 00:02:24,319
+you how to organize your notes for
+
+56
+00:02:20,959 --> 00:02:26,640
+actionability using the PAR method, my
+
+57
+00:02:24,319 --> 00:02:29,040
+most popular framework, which works in
+
+58
+00:02:26,640 --> 00:02:30,959
+any note-taking application. This method
+
+59
+00:02:29,040 --> 00:02:33,360
+of organizing will help you reduce
+
+60
+00:02:30,959 --> 00:02:36,400
+decisionmaking to only the most
+
+61
+00:02:33,360 --> 00:02:39,280
+important set of decisions by answering
+
+62
+00:02:36,400 --> 00:02:42,000
+one question. How is this going to help
+
+63
+00:02:39,280 --> 00:02:44,640
+me move forward? one of my current
+
+64
+00:02:42,000 --> 00:02:47,360
+projects. More on that soon. Part three
+
+65
+00:02:44,640 --> 00:02:50,080
+of the code method is distill. When you
+
+66
+00:02:47,360 --> 00:02:52,640
+distill your notes, you find the essence
+
+67
+00:02:50,080 --> 00:02:55,280
+of the note so that it's maximally
+
+68
+00:02:52,640 --> 00:02:57,760
+impactful. You want the main message of
+
+69
+00:02:55,280 --> 00:03:00,080
+any article, book, video, or
+
+70
+00:02:57,760 --> 00:03:02,879
+presentation you've consumed to be
+
+71
+00:03:00,080 --> 00:03:05,599
+crystal clear at a glance in the middle
+
+72
+00:03:02,879 --> 00:03:07,920
+of the workday or everyday life. If a
+
+73
+00:03:05,599 --> 00:03:10,720
+note isn't distilled to the point of
+
+74
+00:03:07,920 --> 00:03:13,840
+utmost clarity, you will not have the
+
+75
+00:03:10,720 --> 00:03:16,319
+time or energy to identify the important
+
+76
+00:03:13,840 --> 00:03:18,239
+information it contains, much less use
+
+77
+00:03:16,319 --> 00:03:20,959
+it. I'll teach you how to distill your
+
+78
+00:03:18,239 --> 00:03:23,280
+notes effortlessly as you go, turning
+
+79
+00:03:20,959 --> 00:03:25,360
+the process from a chore to something
+
+80
+00:03:23,280 --> 00:03:28,400
+that happens almost without you
+
+81
+00:03:25,360 --> 00:03:30,000
+realizing it. The final step of code is
+
+82
+00:03:28,400 --> 00:03:32,959
+express.
+
+83
+00:03:30,000 --> 00:03:35,680
+By capturing, organizing, and distilling
+
+84
+00:03:32,959 --> 00:03:38,400
+your best thinking, you're primed to
+
+85
+00:03:35,680 --> 00:03:40,400
+express that work in the form of new
+
+86
+00:03:38,400 --> 00:03:43,440
+creative outputs. That can be
+
+87
+00:03:40,400 --> 00:03:46,560
+presentations, a resume, a video script,
+
+88
+00:03:43,440 --> 00:03:48,879
+a project plan, a performance review, or
+
+89
+00:03:46,560 --> 00:03:51,760
+just a list of important values for you
+
+90
+00:03:48,879 --> 00:03:54,480
+and your family. Because you created the
+
+91
+00:03:51,760 --> 00:03:57,120
+most useful building blocks from the
+
+92
+00:03:54,480 --> 00:03:59,599
+resonant experiences in your life, the
+
+93
+00:03:57,120 --> 00:04:02,319
+process of creating becomes so much more
+
+94
+00:03:59,599 --> 00:04:05,040
+natural, fluid, and exciting. If you
+
+95
+00:04:02,319 --> 00:04:07,519
+make code a part of how you think,
+
+96
+00:04:05,040 --> 00:04:10,159
+self-expression becomes natural and
+
+97
+00:04:07,519 --> 00:04:12,400
+almost effortless. And for me, that's
+
+98
+00:04:10,159 --> 00:04:16,160
+the most exciting part of building a
+
+99
+00:04:12,400 --> 00:04:19,040
+second brain. transforming what used to
+
+100
+00:04:16,160 --> 00:04:21,680
+intimidate you into a playful,
+
+101
+00:04:19,040 --> 00:04:23,919
+enlivening part of your day-to-day life.
+
+102
+00:04:21,680 --> 00:04:27,360
+I can't wait to dig into code with you,
+
+103
+00:04:23,919 --> 00:04:31,199
+starting first with capturing notes that
+
+104
+00:04:27,360 --> 00:04:31,199
+resonate. Let's dig in.
+

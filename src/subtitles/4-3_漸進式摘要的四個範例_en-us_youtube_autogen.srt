@@ -1,0 +1,504 @@
+1
+00:00:00,000 --> 00:00:05,279
+[Music]
+
+2
+00:00:02,800 --> 00:00:08,160
+Progressive summarization can be used on
+
+3
+00:00:05,279 --> 00:00:10,480
+any source that can be turned into text.
+
+4
+00:00:08,160 --> 00:00:12,400
+Let's look at four examples. First, a
+
+5
+00:00:10,480 --> 00:00:14,320
+Wikipedia article. If you've ever found
+
+6
+00:00:12,400 --> 00:00:16,880
+yourself visiting the same Wikipedia
+
+7
+00:00:14,320 --> 00:00:19,680
+article again and again, I suggest you
+
+8
+00:00:16,880 --> 00:00:21,680
+create your own private encyclopedia
+
+9
+00:00:19,680 --> 00:00:23,439
+with only the parts that are most
+
+10
+00:00:21,680 --> 00:00:25,680
+relevant to you. In the note below, I
+
+11
+00:00:23,439 --> 00:00:28,400
+captured a few key sentences from the
+
+12
+00:00:25,680 --> 00:00:31,119
+article explaining Bulma's cost disease,
+
+13
+00:00:28,400 --> 00:00:32,880
+a somewhat esoteric term from economics
+
+14
+00:00:31,119 --> 00:00:34,640
+that I'd seen referenced a few times.
+
+15
+00:00:32,880 --> 00:00:36,800
+When I first captured the note, I didn't
+
+16
+00:00:34,640 --> 00:00:38,719
+have time to add tags, highlights, or an
+
+17
+00:00:36,800 --> 00:00:41,360
+executive summary of my own. I saved it
+
+18
+00:00:38,719 --> 00:00:43,280
+to a resource folder for economics to
+
+19
+00:00:41,360 --> 00:00:45,920
+revisit later. A few months later, when
+
+20
+00:00:43,280 --> 00:00:48,160
+it came up in a search for wages, I took
+
+21
+00:00:45,920 --> 00:00:50,000
+a few moments to bold a couple key
+
+22
+00:00:48,160 --> 00:00:51,680
+sentences and highlight the most
+
+23
+00:00:50,000 --> 00:00:53,760
+important one so I could get the gist of
+
+24
+00:00:51,680 --> 00:00:55,520
+it with a glance. I was once on a panel
+
+25
+00:00:53,760 --> 00:00:58,239
+when one of the speakers mentioned this
+
+26
+00:00:55,520 --> 00:01:00,079
+term. Within the 10 seconds before it
+
+27
+00:00:58,239 --> 00:01:01,920
+was my turn to respond, I was able to
+
+28
+00:01:00,079 --> 00:01:03,199
+run a search, look up this note on my
+
+29
+00:01:01,920 --> 00:01:05,360
+tablet where all my notes are
+
+30
+00:01:03,199 --> 00:01:07,280
+synchronized, and speak confidently on
+
+31
+00:01:05,360 --> 00:01:09,439
+the subject as if I had remembered it
+
+32
+00:01:07,280 --> 00:01:11,119
+all along. For our second example, let's
+
+33
+00:01:09,439 --> 00:01:13,040
+look at an online article. One evening,
+
+34
+00:01:11,119 --> 00:01:14,960
+I was reading this online article that I
+
+35
+00:01:13,040 --> 00:01:17,280
+saw shared on social media. The article
+
+36
+00:01:14,960 --> 00:01:18,960
+explained how Google uses structured
+
+37
+00:01:17,280 --> 00:01:21,280
+interviews as part of their hiring
+
+38
+00:01:18,960 --> 00:01:23,439
+process to reduce bias, ensure
+
+39
+00:01:21,280 --> 00:01:25,840
+consistency, and learn from past hires.
+
+40
+00:01:23,439 --> 00:01:28,320
+I was a solo freelancer at the time and
+
+41
+00:01:25,840 --> 00:01:30,159
+had no immediate use for knowledge about
+
+42
+00:01:28,320 --> 00:01:32,240
+hiring practices. But I knew that
+
+43
+00:01:30,159 --> 00:01:34,320
+someday I might. So, I decided to save
+
+44
+00:01:32,240 --> 00:01:37,040
+the paragraph you see below to my second
+
+45
+00:01:34,320 --> 00:01:39,840
+brain. Almost 2 years later, I was
+
+46
+00:01:37,040 --> 00:01:42,400
+finally ready to hire my first employee.
+
+47
+00:01:39,840 --> 00:01:44,960
+I remember the feeling of anxiety as I
+
+48
+00:01:42,400 --> 00:01:46,479
+prepared to take on this major financial
+
+49
+00:01:44,960 --> 00:01:48,240
+commitment, not to mention the
+
+50
+00:01:46,479 --> 00:01:51,520
+responsibility of managing a direct
+
+51
+00:01:48,240 --> 00:01:54,320
+report. Luckily, I had a handful of
+
+52
+00:01:51,520 --> 00:01:56,560
+highly actionable notes saved in a
+
+53
+00:01:54,320 --> 00:01:59,040
+resource folder called hiring. To get
+
+54
+00:01:56,560 --> 00:02:01,439
+started, I moved the entire folder from
+
+55
+00:01:59,040 --> 00:02:03,680
+resources to projects. Then, I spent
+
+56
+00:02:01,439 --> 00:02:05,439
+about 30 minutes to review the notes it
+
+57
+00:02:03,680 --> 00:02:07,040
+contained and highlight the most
+
+58
+00:02:05,439 --> 00:02:08,720
+relevant takeaways. Those highlights
+
+59
+00:02:07,040 --> 00:02:11,120
+were the starting point for the hiring
+
+60
+00:02:08,720 --> 00:02:13,200
+process I ended up using for my own
+
+61
+00:02:11,120 --> 00:02:15,599
+business, inspired by one of the most
+
+62
+00:02:13,200 --> 00:02:17,440
+innovative and desirable employers in
+
+63
+00:02:15,599 --> 00:02:20,319
+the world. For our third progressive
+
+64
+00:02:17,440 --> 00:02:22,400
+summary example, let's talk podcasts and
+
+65
+00:02:20,319 --> 00:02:24,400
+audio. I was driving with my wife one
+
+66
+00:02:22,400 --> 00:02:26,000
+weekend to a nearby cabin in the
+
+67
+00:02:24,400 --> 00:02:27,840
+mountains, listening to a podcast
+
+68
+00:02:26,000 --> 00:02:29,360
+conversation with an entrepreneur who
+
+69
+00:02:27,840 --> 00:02:31,680
+was talking about running an online
+
+70
+00:02:29,360 --> 00:02:33,840
+school called the Academy of Culinary
+
+71
+00:02:31,680 --> 00:02:35,599
+Nutrition. I was driving and unable to
+
+72
+00:02:33,840 --> 00:02:37,840
+write anything down. But as soon as we
+
+73
+00:02:35,599 --> 00:02:40,160
+arrived, I sat in the car for a few
+
+74
+00:02:37,840 --> 00:02:42,000
+minutes and captured the ideas I
+
+75
+00:02:40,160 --> 00:02:43,920
+remembered from the podcast. A few
+
+76
+00:02:42,000 --> 00:02:46,480
+months later, I was preparing a launch
+
+77
+00:02:43,920 --> 00:02:48,319
+campaign for a new version of our online
+
+78
+00:02:46,480 --> 00:02:50,560
+course. I had only a couple weeks to
+
+79
+00:02:48,319 --> 00:02:52,879
+prepare for it. Definitely not enough
+
+80
+00:02:50,560 --> 00:02:54,800
+time to do more research. As part of my
+
+81
+00:02:52,879 --> 00:02:56,879
+preparation, I went through this note,
+
+82
+00:02:54,800 --> 00:02:58,959
+which I found within an area folder for
+
+83
+00:02:56,879 --> 00:03:01,120
+online education, and bolded the parts
+
+84
+00:02:58,959 --> 00:03:03,200
+that most resonated with me. Then just
+
+85
+00:03:01,120 --> 00:03:05,599
+before our launch kickoff, I highlighted
+
+86
+00:03:03,200 --> 00:03:07,680
+the parts I wanted to apply to our own
+
+87
+00:03:05,599 --> 00:03:09,760
+situation. The highlighted passages you
+
+88
+00:03:07,680 --> 00:03:12,319
+see here were the sparks that eventually
+
+89
+00:03:09,760 --> 00:03:14,319
+led to us hiring alumni of the course to
+
+90
+00:03:12,319 --> 00:03:16,879
+coach new students. Finally, let's talk
+
+91
+00:03:14,319 --> 00:03:18,560
+about using progressive summarization on
+
+92
+00:03:16,879 --> 00:03:20,400
+meeting notes. Taking notes during
+
+93
+00:03:18,560 --> 00:03:22,319
+meetings is a common practice, but it's
+
+94
+00:03:20,400 --> 00:03:24,080
+often not clear what we should do with
+
+95
+00:03:22,319 --> 00:03:25,920
+those notes afterward. I captured this
+
+96
+00:03:24,080 --> 00:03:27,680
+note during a conversation with a friend
+
+97
+00:03:25,920 --> 00:03:29,680
+of mine who has experience designing
+
+98
+00:03:27,680 --> 00:03:31,840
+recording studios. We were remodeling
+
+99
+00:03:29,680 --> 00:03:33,280
+our garage into a home studio and I
+
+100
+00:03:31,840 --> 00:03:35,200
+wanted to get his advice. He was kind
+
+101
+00:03:33,280 --> 00:03:37,040
+enough to come over and walk me through
+
+102
+00:03:35,200 --> 00:03:38,879
+his recommendations and I wrote down the
+
+103
+00:03:37,040 --> 00:03:40,959
+main points in the notes app on my
+
+104
+00:03:38,879 --> 00:03:42,640
+smartphone as he spoke. Sometime later,
+
+105
+00:03:40,959 --> 00:03:44,560
+I happened to be driving by the local
+
+106
+00:03:42,640 --> 00:03:46,400
+hardware store on my way home and
+
+107
+00:03:44,560 --> 00:03:48,159
+realized that I could pop in and get
+
+108
+00:03:46,400 --> 00:03:50,000
+some of the supplies my friend had
+
+109
+00:03:48,159 --> 00:03:52,000
+recommended. I took out my smartphone,
+
+110
+00:03:50,000 --> 00:03:54,239
+did a search for home studio, and found
+
+111
+00:03:52,000 --> 00:03:56,319
+this note. I took a couple minutes while
+
+112
+00:03:54,239 --> 00:03:58,239
+sitting in the car and bolded the terms
+
+113
+00:03:56,319 --> 00:03:59,760
+I would need to purchase at some point
+
+114
+00:03:58,239 --> 00:04:01,840
+which were buried among other
+
+115
+00:03:59,760 --> 00:04:04,720
+suggestions he had made. I then copied
+
+116
+00:04:01,840 --> 00:04:07,519
+and pasted only the bolded items into a
+
+117
+00:04:04,720 --> 00:04:09,840
+separate list below my original notes.
+
+118
+00:04:07,519 --> 00:04:11,840
+And suddenly I had a convenient shopping
+
+119
+00:04:09,840 --> 00:04:13,439
+list I could easily reference while
+
+120
+00:04:11,840 --> 00:04:15,280
+browsing the store. This example
+
+121
+00:04:13,439 --> 00:04:17,519
+illustrates how even progressively
+
+122
+00:04:15,280 --> 00:04:19,840
+summarizing notes from our own
+
+123
+00:04:17,519 --> 00:04:22,479
+conversations can be immensely useful.
+
+124
+00:04:19,840 --> 00:04:24,720
+Remember, often your own thoughts need
+
+125
+00:04:22,479 --> 00:04:27,680
+some distillation before you can take
+
+126
+00:04:24,720 --> 00:04:27,680
+action on them.
+

@@ -1,0 +1,396 @@
+1
+00:00:01,640 --> 00:00:04,960
+[Music]
+
+2
+00:00:02,879 --> 00:00:07,040
+While using my progressive summarization
+
+3
+00:00:04,960 --> 00:00:08,800
+highlighting technique is an incredible
+
+4
+00:00:07,040 --> 00:00:11,200
+tool for helping your notes be
+
+5
+00:00:08,800 --> 00:00:12,800
+discoverable and useful in the future.
+
+6
+00:00:11,200 --> 00:00:14,639
+There's a few ways that people go wrong
+
+7
+00:00:12,800 --> 00:00:16,640
+when they start. Let me walk you through
+
+8
+00:00:14,639 --> 00:00:18,800
+these common issues and how to combat
+
+9
+00:00:16,640 --> 00:00:20,560
+them. The first mistake is over
+
+10
+00:00:18,800 --> 00:00:22,480
+highlighting. You may have experienced
+
+11
+00:00:20,560 --> 00:00:24,960
+this back in school, highlighting
+
+12
+00:00:22,480 --> 00:00:26,960
+paragraph after paragraph or entire
+
+13
+00:00:24,960 --> 00:00:29,359
+pages of textbooks. When it comes to
+
+14
+00:00:26,960 --> 00:00:31,279
+note-taking, less is more. If you're
+
+15
+00:00:29,359 --> 00:00:33,520
+going to capture everything, you might
+
+16
+00:00:31,279 --> 00:00:35,120
+as well capture nothing. Same goes for
+
+17
+00:00:33,520 --> 00:00:37,920
+highlighting. Highlights are for
+
+18
+00:00:35,120 --> 00:00:40,320
+capturing the essence. You will always
+
+19
+00:00:37,920 --> 00:00:42,399
+be able to go back and review the full
+
+20
+00:00:40,320 --> 00:00:44,719
+original source if needed. A helpful
+
+21
+00:00:42,399 --> 00:00:47,120
+rule of thumb is that each layer of
+
+22
+00:00:44,719 --> 00:00:49,840
+highlighting should include no more than
+
+23
+00:00:47,120 --> 00:00:51,760
+10 to 20% of the previous layer. Let's
+
+24
+00:00:49,840 --> 00:00:55,280
+say you save a series of excerpts from a
+
+25
+00:00:51,760 --> 00:00:57,600
+book amounting to 500 words. Within that
+
+26
+00:00:55,280 --> 00:01:00,160
+layer two of bolding text should include
+
+27
+00:00:57,600 --> 00:01:02,239
+no more than about 100 words. Then a
+
+28
+00:01:00,160 --> 00:01:04,799
+final third layer of highlighting should
+
+29
+00:01:02,239 --> 00:01:07,040
+contain no more than about 20 words. Of
+
+30
+00:01:04,799 --> 00:01:08,560
+course, this isn't an exact science, but
+
+31
+00:01:07,040 --> 00:01:11,119
+if you find yourself highlighting
+
+32
+00:01:08,560 --> 00:01:13,280
+everything, this general idea will help
+
+33
+00:01:11,119 --> 00:01:15,280
+you rein yourself in. The second common
+
+34
+00:01:13,280 --> 00:01:17,439
+mistake I see people making is
+
+35
+00:01:15,280 --> 00:01:18,799
+highlighting without a purpose in mind.
+
+36
+00:01:17,439 --> 00:01:21,119
+You shouldn't use progressive
+
+37
+00:01:18,799 --> 00:01:23,680
+summarization all the time. In fact, the
+
+38
+00:01:21,119 --> 00:01:26,240
+best time to progressively summarize is
+
+39
+00:01:23,680 --> 00:01:28,640
+when you're getting ready to create or
+
+40
+00:01:26,240 --> 00:01:31,280
+execute something. Unlike capture and
+
+41
+00:01:28,640 --> 00:01:33,040
+organize, which take mere seconds, it
+
+42
+00:01:31,280 --> 00:01:35,680
+takes time and effort to distill your
+
+43
+00:01:33,040 --> 00:01:38,640
+notes. If you try and do it with every
+
+44
+00:01:35,680 --> 00:01:40,960
+single note upfront, you'll quickly be
+
+45
+00:01:38,640 --> 00:01:43,119
+mired in hours of meticulous
+
+46
+00:01:40,960 --> 00:01:46,399
+highlighting with no clear purpose in
+
+47
+00:01:43,119 --> 00:01:48,799
+mind. You cannot afford such a giant
+
+48
+00:01:46,399 --> 00:01:51,119
+investment of time without knowing
+
+49
+00:01:48,799 --> 00:01:53,520
+whether it will pay off. Instead, wait
+
+50
+00:01:51,119 --> 00:01:56,079
+until you know how you'll put the note
+
+51
+00:01:53,520 --> 00:01:58,320
+to use. For example, when I'm preparing
+
+52
+00:01:56,079 --> 00:02:00,399
+to write a blog post or article, I'll
+
+53
+00:01:58,320 --> 00:02:02,640
+usually start by highlighting the most
+
+54
+00:02:00,399 --> 00:02:04,240
+interesting points from a group of notes
+
+55
+00:02:02,640 --> 00:02:06,320
+that I think will be relevant to the
+
+56
+00:02:04,240 --> 00:02:08,560
+topic I'm writing about. That way, I
+
+57
+00:02:06,320 --> 00:02:10,959
+have a predictable, not too difficult
+
+58
+00:02:08,560 --> 00:02:13,040
+task to get me warmed up for writing.
+
+59
+00:02:10,959 --> 00:02:15,120
+The same way an athlete might have a
+
+60
+00:02:13,040 --> 00:02:18,080
+warm-up and stretching routine, you have
+
+61
+00:02:15,120 --> 00:02:21,200
+to always assume that any given note
+
+62
+00:02:18,080 --> 00:02:24,000
+won't necessarily ever be useful until
+
+63
+00:02:21,200 --> 00:02:26,879
+proven otherwise. You have no idea what
+
+64
+00:02:24,000 --> 00:02:28,800
+your future self will need, want, or be
+
+65
+00:02:26,879 --> 00:02:30,959
+working on. So, the rule of thumb is
+
+66
+00:02:28,800 --> 00:02:32,239
+that every time you touch a note, you
+
+67
+00:02:30,959 --> 00:02:35,040
+should make it a little more
+
+68
+00:02:32,239 --> 00:02:37,599
+discoverable for your future self by
+
+69
+00:02:35,040 --> 00:02:39,519
+making a key passage bold or adding a
+
+70
+00:02:37,599 --> 00:02:41,680
+highlight. This ensures that the notes
+
+71
+00:02:39,519 --> 00:02:43,760
+you interact with most often will
+
+72
+00:02:41,680 --> 00:02:46,560
+naturally become the most discoverable.
+
+73
+00:02:43,760 --> 00:02:48,959
+Not through some elaborate upfront plan,
+
+74
+00:02:46,560 --> 00:02:50,720
+but through the everyday organic
+
+75
+00:02:48,959 --> 00:02:52,239
+interaction you have with your
+
+76
+00:02:50,720 --> 00:02:55,200
+knowledge. The third highlighting
+
+77
+00:02:52,239 --> 00:02:57,519
+mistake is simply making highlighting
+
+78
+00:02:55,200 --> 00:03:00,239
+too difficult. Don't overthink
+
+79
+00:02:57,519 --> 00:03:03,280
+highlighting. Certain passages will move
+
+80
+00:03:00,239 --> 00:03:04,640
+you, grab your attention, surprise you.
+
+81
+00:03:03,280 --> 00:03:06,480
+Those are signals that you found
+
+82
+00:03:04,640 --> 00:03:08,319
+something important and it's time to add
+
+83
+00:03:06,480 --> 00:03:11,120
+a highlight. When you learn the art of
+
+84
+00:03:08,319 --> 00:03:13,599
+distillation, you will gain a lifelong
+
+85
+00:03:11,120 --> 00:03:15,920
+skill that will impact every area of
+
+86
+00:03:13,599 --> 00:03:18,319
+your life. Think of a storyteller that
+
+87
+00:03:15,920 --> 00:03:21,440
+captivates you with every word. Their
+
+88
+00:03:18,319 --> 00:03:23,920
+story is well distilled with unnecessary
+
+89
+00:03:21,440 --> 00:03:25,920
+details stripped away. Even in our daily
+
+90
+00:03:23,920 --> 00:03:28,800
+conversations, the ability to be
+
+91
+00:03:25,920 --> 00:03:31,360
+succinct without missing key details is
+
+92
+00:03:28,800 --> 00:03:33,519
+what leads to exciting conversations
+
+93
+00:03:31,360 --> 00:03:36,159
+that leave both people feeling inspired.
+
+94
+00:03:33,519 --> 00:03:39,200
+Distillation is at the heart of all
+
+95
+00:03:36,159 --> 00:03:41,519
+communication. By using highlights to
+
+96
+00:03:39,200 --> 00:03:44,080
+point out what matters most to you, you
+
+97
+00:03:41,519 --> 00:03:47,040
+have a way to deliberately practice the
+
+98
+00:03:44,080 --> 00:03:51,519
+skill of distilling every day in the
+
+99
+00:03:47,040 --> 00:03:51,519
+privacy of your personal notes.
+

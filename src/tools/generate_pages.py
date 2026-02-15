@@ -1,57 +1,81 @@
 #!/usr/bin/env python3
-"""Generate HTML and Markdown one-pager from transcripts.json."""
+"""Generate HTML and Markdown one-pager from transcripts.json.
+
+Course: 打造第二大腦，資訊超載時代的高效能知識管理術 (Building a Second Brain)
+Author: Tiago Forte
+"""
 
 import json
 from datetime import date
 from pathlib import Path
 
 BASE_DIR = Path(__file__).parent
-DEPLOY_DIR = Path.home().parent / "ching_yi_ng_groupDir/ghq/github.com/cyng93/brain-training"
-DATA = json.loads((BASE_DIR / "transcripts.json").read_text(encoding="utf-8"))
+DEPLOY_DIR = BASE_DIR / ".." / ".."  # building-a-second-brain worktree root
+DATA = json.loads((BASE_DIR / ".." / "transcripts.json").read_text(encoding="utf-8"))
 
 # Hand-crafted summaries for each video
 SUMMARIES = {
-    "1-1": "池田義博介紹自己從普通工程師到六屆日本記憶力冠軍的經歷，說明本課程旨在透過科學化的大腦訓練，全面提升記憶力、注意力、學習力等六大腦力。",
-    "1-2": "說明大腦的「神經可塑性」——無論年齡都能建立新的神經連結。課程以「自我控制」與「影像控制」為基礎，強化前額葉與海馬迴功能，提升六大認知能力。",
-    "2-1": "介紹正念冥想作為自我控制力的核心訓練，以及影像控制對記憶、專注、創造力的重要性。兩者都能鍛鍊前額葉皮質，是整門課程的能力基礎。",
-    "2-2": "解說大腦的記憶原理：海馬迴如何決定短期記憶是否轉為長期記憶。提出促進記憶的三大條件——記憶意願、情感連結、資訊加工（前額葉皮質的思考活動）。",
-    "2-3": "介紹認知心理學的兩大記憶策略：維持性複誦（適合短期或初階記憶）與精緻化（賦予意義、建立關聯、故事化、視覺化、用自己的話說明）。精緻化是本課程最重要的記憶概念。",
-    "3-1": "介紹池田式正念冥想法——結合慢呼吸（吸:吐 = 1:2）與數字影像想像，透過提升心率變異（HRV）來強化自我控制力與前額葉皮質功能。建議每日練習，從5分鐘開始逐步增至20分鐘。",
-    "3-2": "介紹「影像串流」訓練法：隨機選10個單字編成故事，邊想像影像邊出聲描述。同時訓練抽象化思考、想像力、語言表達與後設認知，全面鍛鍊前額葉皮質。進階版為不依靠單字自由延伸故事。",
-    "4-1": "說明「三循環速習法」的理論基礎：記憶會遺忘、複習的最佳時機是快要遺忘時、速度學習優先建立整體框架。透過回憶促進現象，先建立框架後個別理解會自動加深。",
-    "4-2": "三循環速習法的具體操作：以頁為區塊單位，按 a→a→b→a→b→c 的三循環順序推進學習。搭配檢查表維持動機與成就感，以閱讀為主、在理解不足處做記號，第二次複習後框架自動深化。",
-    "5-1": "說明「輸出」對記憶鞏固的重要性：主動回憶（Active Recall）比反覆閱讀更能建立可運用的知識網絡。一分鐘寫作法結合三循環速習法，形成完美的輸入-輸出學習循環。",
-    "5-2": "一分鐘寫作法的具體操作：選擇關鍵字、計時一分鐘、不停筆書寫。利用截止日期效應提升專注力，一分鐘不停筆為合格標準。搭配固定時間地點、降低門檻、記錄進度等技巧養成習慣。",
-    "6-1": "介紹「框架式閱讀法」：利用促發效應（先讀目錄、想像內容），建立資訊框架後再重複閱讀。強調動手閱讀（畫線、寫筆記）的神經科學效益，以及「以輸出為前提閱讀」的心態。",
-    "6-2": "介紹「PITA筆記法」：分為準備(P)、資訊記錄(I)、疑問想法(T)、解決(A)四區域。利用促發效應、蔡格尼克效應、生成效應等心理學原理，將工作記憶最大化用於思考，讓筆記成為知識資產。",
-    "7-1": "介紹「A4一張記憶法」：將A4紙分為四區——問題區（主動回想）、答案區（抽認卡式訓練）、意義化區（精緻化/左腦語言處理）、影像區（右腦視覺化）。透過雙重編碼理論同時強化記憶、思考力與想像力。",
-    "7-2": "探討創意的本質：靈感來自潛在記憶的重新組合，而非憑空產生。介紹預設模式網路（DMN）——大腦在放空狀態時活化，促進無意識記憶的重組，是產生創造性想法的關鍵腦內機制。",
-    "7-3": "介紹「不間斷書寫法」：暫時放鬆前額葉皮質的理性控制（暫時性去抑制），從潛在記憶中引出自由發想。規則是不停筆、不給人看，讓思考的混沌原始素材自然湧現，培養創造性思維。",
-    "8-1": "說明「未來記憶」的創造：利用圖像優勢效應與睡前記憶黃金時間，將目標以影像形式植入大腦。透過選擇性注意機制，潛意識會自動蒐集與目標相關的資訊。介紹SMART目標設定法。",
-    "8-2": "介紹目標達成的實踐策略：小步驟思維（萬里長城故事）、If-Then計劃法、替代強化、內在動機與自我決定理論（自主性、勝任感、關聯性）、認知偏誤的重新框架。四大力量：未來記憶、習慣機制、行為設計、思考為盟友。",
+    "1-1": "Introduces the concept of Building a Second Brain as a solution to information overload and memory limitations, explaining how we struggle to retain valuable insights from the vast amounts of content we consume daily.",
+    "1-2": "Defines what a note is in the context of a second brain—a discrete unit of information interpreted through your unique perspective and stored digitally outside your head, containing anything from book passages to images to voice memos.",
+    "1-3": "Explains the four essential capabilities of a second brain: making ideas concrete, revealing new associations between ideas, incubating ideas over time, and sharpening your unique perspectives, illustrated by examples like Watson and Crick's DNA discovery.",
+    "1-4": "Discusses how to choose the right note-taking app as the centerpiece of your second brain, emphasizing that the app's features for saving diverse media types matter more than which specific app you choose.",
+    "1-5": "Addresses whether to maintain separate second brains for work and personal life, recommending that every knowledge worker have their own second brain with the option to designate separate areas for work-specific content within the same system.",
+    "1-6": "Introduces the CODE method (Capture, Organize, Distill, Express) as the four-step framework for utilizing your second brain, reflecting how successful creatives throughout history have accomplished great things.",
+    "2-1": "Teaches the mindset of a curator for building a knowledge bank, encouraging selective capture of only information that resonates with you rather than trying to save everything, inspired by the historical practice of commonplace books.",
+    "2-2": "Introduces the '12 Favorite Problems' exercise inspired by physicist Richard Feynman, where you keep a list of questions you're passionate about to guide what information you capture and make decision-making easier.",
+    "2-3": "Presents four criteria for deciding what to capture: whether it inspires you, is useful, is personal, or is surprising, emphasizing saving select passages rather than entire chapters to avoid information overload.",
+    "2-4": "Explains how to set up a capture workflow using various apps, plugins, and tools that make exporting content from different sources (ebooks, articles, videos) into your note-taking app easier or automatic.",
+    "3-1": "Introduces the challenge of organizing accumulated notes and previews an action-based approach to organization that differs from traditional academic categorization systems.",
+    "3-2": "Explains the PARA system for organizing information into four categories: Projects (short-term efforts you're working on now), Areas (long-term responsibilities), Resources (topics for future use), and Archives (inactive items).",
+    "3-3": "Provides a detailed walkthrough of Tiago Forte's personal PARA setup in Evernote, demonstrating how Projects, Areas, Resources, and Archives folders are structured and used in practice with real examples.",
+    "3-4": "Advises separating capture and organize into distinct steps, recommending a simple rule: when in doubt about where to file a note, default to saving it in a project folder related to your current goals rather than agonizing over the perfect category.",
+    "3-5": "Emphasizes that completing creative projects is like oxygen for your second brain, providing momentum and accomplishment that keeps the system nourished and primed for action, regardless of how small the wins are.",
+    "4-1": "Identifies discoverability as the most critical factor determining whether notes become useful in the future, explaining that without it, the more notes you gather, the harder they become to review and access.",
+    "4-2": "Introduces Progressive Summarization, a technique of layering multiple rounds of highlighting on top of one another to enhance note discoverability, starting with saving resonant excerpts and progressively bolding key passages.",
+    "4-3": "Demonstrates Progressive Summarization through four examples (Wikipedia article, podcast transcript, book passage, and webinar notes), showing how to progressively highlight and summarize content to extract the most relevant insights.",
+    "4-4": "Warns against three common mistakes with Progressive Summarization: over-highlighting (defeating the purpose), highlighting without a purpose (summarize on demand, not in advance), and making highlighting too complex or time-consuming.",
+    "5-1": "Establishes that attention is your most scarce and precious resource, and building a second brain is about creating a system that radically reduces the amount of attention needed to find and use information, allowing you to focus on creative work.",
+    "5-2": "Introduces the concept of Intermediate Packets—small, reusable building blocks of work in progress (like modules, sketches, or demos) that can be saved in your second brain and reused across multiple projects, dramatically reducing creative effort.",
+    "5-3": "Teaches four retrieval methods for finding notes: search (when you know what you're looking for), browsing (exploring folders), tags (cross-cutting themes), and related notes (serendipitous connections), each useful in different contexts.",
+    "6-1": "Explains that all creative work follows a pattern of alternating between divergence (brainstorming and exploring possibilities) and convergence (narrowing down and completing), both essential for successful creative output.",
+    "6-2": "Presents three strategies for completing creative projects through convergence: the Archipelago of Ideas (assembling promising points), the Hemingway Bridge (stopping mid-sentence to ease restart), and Dial Down the Scope (progressively reducing project scale to ship).",
+    "6-3": "Provides a Project Kickoff Checklist with steps including capturing current thinking, reviewing folders and past projects, searching for related terms, moving relevant notes, and creating an outline to give new projects a structured start.",
+    "6-4": "Offers a Project Completion Checklist with five steps to capture reusable knowledge assets before archiving: marking completion, reviewing notes for lessons learned, moving useful material to other projects, crossing off tasks, and archiving the project.",
+    "6-5": "Details a Weekly Review practice (done every 3-10 days) for maintaining your second brain, including clearing inboxes, processing notes, reviewing calendars and tasks, updating project lists, and reviewing someday/maybe items to prevent overwhelm.",
+    "6-6": "Concludes the course by framing Building a Second Brain as a journey of personal transformation from a scarcity mindset (hoarding information) to an abundance mindset (generously sharing knowledge), shifting your identity from passive consumer to active orchestrator of your life.",
 }
 
-# YouTube video IDs (playlist: PLKInOIgV1wdJCO2OC14czXZlveaPXijL6)
-PLAYLIST_ID = "PLKInOIgV1wdJCO2OC14czXZlveaPXijL6"
+# YouTube video IDs (playlist: PLKInOIgV1wdJsB1GDcWyFr01T4HGq3d8Y)
+PLAYLIST_ID = "PLKInOIgV1wdJsB1GDcWyFr01T4HGq3d8Y"
 VIDEO_YT_IDS = {
-    "1-1": "3WKZ-94JoKw",
-    "1-2": "QVkI4dNmQuU",
-    "2-1": "tOnZW9NmHak",
-    "2-2": "504r4qrQJ8I",
-    "2-3": "cFuBPZac-oM",
-    "3-1": "a7i9szGURaE",
-    "3-2": "TI-Eemx3prQ",
-    "4-1": "56q2Yu8KbeE",
-    "4-2": "qoznIhhou18",
-    "5-1": "U7xJr9lM1QE",
-    "5-2": "QTyfviBvp-M",
-    "6-1": "f4-fTzyi9bQ",
-    "6-2": "f__Gy4W0CaQ",
-    "7-1": "GBVTpSLWoSc",
-    "7-2": "tlYRALjNjxg",
-    "7-3": "109ULwX8eCc",
-    "8-1": "QVzQGsZEEbA",
-    "8-2": "0JYrnaD7ACc",
+    "1-1": "v6C_4piiRTY",
+    "1-2": "tdELM4-AjMY",
+    "1-3": "IOBIMHvuUFw",
+    "1-4": "6bMnSV7icog",
+    "1-5": "s4vwICo-Y80",
+    "1-6": "WL6-5HcfmFE",
+    "2-1": "rXHn04SrjrI",
+    "2-2": "hCcKJF8bw5A",
+    "2-3": "7_Z8d2rEjY4",
+    "2-4": "YEWbQDBR1KI",
+    "3-1": "O-GN0wv6ejU",
+    "3-2": "Oh6Ng88j2wE",
+    "3-3": "1JFtQnS4urc",
+    "3-4": "UVeBqI7X77Y",
+    "3-5": "AQqDANz1UlA",
+    "4-1": "15c-LR1GbZ8",
+    "4-2": "rh-G-UeWQIo",
+    "4-3": "1CKG5W1sLQs",
+    "4-4": "JIcr-p4aVa8",
+    "5-1": "8DUFD6rV7_U",
+    "5-2": "cBJVe0mZAlc",
+    "5-3": "IWa7T7EDRXI",
+    "6-1": "WrpL2d8Mjok",
+    "6-2": "TjTJbzsvnsc",
+    "6-3": "509mtnAPSxQ",
+    "6-4": "IjQr-4YP7S0",
+    "6-5": "aLP9TWVw2Zg",
+    "6-6": "UnY1KGIFs9Y",
 }
 
 
@@ -634,7 +658,7 @@ body.sidebar-open #toc-toggle {{
   </header>
 
   <div class="toolbar">
-    <input type="text" id="search" placeholder="搜尋逐字稿內容..." autocomplete="off">
+    <input type="text" id="search" placeholder="Search transcript content..." autocomplete="off">
     <button onclick="clearSearch()">清除</button>
     <button onclick="toggleTheme()" id="theme-btn">🌙 深色模式</button>
   </div>
@@ -661,7 +685,7 @@ body.sidebar-open #toc-toggle {{
   {"".join(videos_html)}
 
   <footer>
-    {DATA["course_title"]} — {DATA["author"]} ・ 逐字稿由 AI 視覺辨識燒入字幕提取
+    {DATA["course_title"]} — {DATA["author"]} ・ Transcript from YouTube auto-generated subtitles
   </footer>
 </div>
 
@@ -936,7 +960,7 @@ document.addEventListener('DOMContentLoaded', () => {{
 
 def main():
     html = generate_html()
-    html_path = DEPLOY_DIR / "科學的大腦鍛鍊法_transcript.html"
+    html_path = DEPLOY_DIR / "打造第二大腦，資訊超載時代的高效能知識管理術_transcript.html"
     html_path.write_text(html, encoding="utf-8")
     print(f"Wrote {html_path} ({len(html):,} chars)")
 

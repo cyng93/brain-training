@@ -1,23 +1,24 @@
-# CLAUDE.md — brain-training
+# CLAUDE.md — building-a-second-brain
 
 ## Project Overview
 
-Single-page HTML course transcript site for **科學的大腦鍛鍊法** (Scientific Brain Training)
-by 池田義博 (Ikeda Yoshihiro). Deployed via GitHub Pages.
+Single-page HTML course transcript site for **打造第二大腦，資訊超載時代的高效能知識管理術** (Building a Second Brain)
+by Tiago Forte. Deployed via GitHub Pages.
 
-- **Live site:** https://cyng93.github.io/brain-training/
-- **Course:** 18 lessons across 8 chapters (~3.5 hrs total)
-- **Source:** PressPlay (private), YouTube backup (public)
+- **Live site:** https://cyng93.github.io/building-a-second-brain/
+- **Course:** 28 lessons across 6 chapters
+- **Source:** PressPlay (private): https://www.pressplay.cc/project/C3CB7002B10186A76E47ED34F5F8437C
+              YouTube backup (public): https://studio.youtube.com/playlist/PLKInOIgV1wdJsB1GDcWyFr01T4HGq3d8Y/videos
 
 ## Directory Layout
 
 ```
-brain-training/
+building-a-second-brain/
 ├── .nojekyll                          # Bypass Jekyll processing for GitHub Pages
 ├── .gitignore                         # Ignores src/inputs/ and src/subtitle_frames_for_ocr/
 ├── CLAUDE.md                          # This file
-├── index.html                         # Symlink → 科學的大腦鍛鍊法_transcript.html
-├── 科學的大腦鍛鍊法_transcript.html     # Main HTML (single-file, self-contained)
+├── index.html                         # Symlink → 打造第二大腦，資訊超載時代的高效能知識管理術_transcript.html
+├── 打造第二大腦，資訊超載時代的高效能知識管理術_transcript.html     # Main HTML (single-file, self-contained)
 └── src/
     ├── inputs/                        # (gitignored) Course MP4 files from PressPlay
     ├── tools/
@@ -25,18 +26,17 @@ brain-training/
     │   ├── make_grids.sh              # Helper: create 10-frame grid composites
     │   ├── parse_srt.py               # STEP 3: SRT → JSON
     │   └── generate_pages.py          # STEP 4: JSON → HTML
-    ├── subtitle_frames_for_ocr/       # (gitignored) ~15K intermediate frame images
+    ├── subtitle_frames_for_ocr/       # (gitignored) ~??K intermediate frame images
     ├── subtitles/
-    │   ├── *_zh-TW_visual.srt         # 18 files — curated OCR output (primary source)
-    │   └── *_jp_youtube_autogen.srt   # 18 files — YouTube auto-generated Japanese (reference)
-    └── transcripts.json               # 192K — structured JSON of all 18 lesson transcripts
+    │   └── *_en-us_visual.srt         # 28 files — curated OCR output (primary source)
+    └── transcripts.json               # ??K — structured JSON of all 28 lesson transcripts
 ```
 
 ## Build Pipeline
 
 ```
 Prerequisites:
-  - Course MP4 video files (18 files, from PressPlay)
+  - Course MP4 video files (28 files, from PressPlay)
   - brew install ffmpeg tesseract
   - brew install yt-dlp (optional, for downloading YouTube auto-generated subtitles)
 
@@ -54,7 +54,7 @@ Prerequisites:
 │ STEP 1: Extract subtitle frames                            │
 │                                                            │
 │   src/tools/extract_all.sh                                 │
-│     Input:  src/inputs/*.mp4 (18 course videos)            │
+│     Input:  src/inputs/*.mp4 (28 course videos)            │
 │     Output: src/subtitle_frames_for_ocr/                   │
 │             ├── {id}_{nnnn}.jpg  (per-second frames)       │
 │             └── {id}_grid_{nn}.jpg (10-frame composites)   │
@@ -68,7 +68,7 @@ Prerequisites:
 │                                                            │
 │   Feed grid images to Claude for OCR + deduplication       │
 │     Input:  src/subtitle_frames_for_ocr/{id}_grid_*.jpg    │
-│     Output: src/subtitles/*_zh-TW_visual.srt               │
+│     Output: src/subtitles/*_en-US_visual.srt               │
 └─────────────────────────────────────────────────────────────┘
                             │
                             ▼
@@ -76,7 +76,7 @@ Prerequisites:
 │ STEP 3: SRT → JSON                                         │
 │                                                            │
 │   python3 src/tools/parse_srt.py                           │
-│     Input:  src/subtitles/*_zh-TW_visual.srt (18 files)    │
+│     Input:  src/subtitles/*_en-US_visual.srt (28 files)    │
 │     Output: src/transcripts.json                           │
 └─────────────────────────────────────────────────────────────┘
                             │
@@ -86,7 +86,7 @@ Prerequisites:
 │                                                            │
 │   python3 src/tools/generate_pages.py                      │
 │     Input:  src/transcripts.json                           │
-│     Output: 科學的大腦鍛鍊法_transcript.html (repo root)    │
+│     Output: 打造第二大腦，資訊超載時代的高效能知識管理術_transcript.html (repo root)    │
 │             (index.html symlinks to this)                  │
 └─────────────────────────────────────────────────────────────┘
                             │
@@ -94,14 +94,14 @@ Prerequisites:
 ┌─────────────────────────────────────────────────────────────┐
 │ STEP 5: Deploy                                             │
 │                                                            │
-│   git push → GitHub Pages auto-deploys from main branch    │
-│     Live at: https://cyng93.github.io/brain-training/      │
+│   git push → GitHub Pages auto-deploys from building-a-second-brain branch    │
+│     Live at: https://cyng93.github.io/brain-training/building-a-second-brain/      │
 └─────────────────────────────────────────────────────────────┘
 ```
 
 ## HTML Features
 
-1. Full 18-lesson transcript with YouTube click-to-load embedding
+1. Full 28-lesson transcript with YouTube click-to-load embedding
 2. Real-time search across all transcripts with highlight
 3. Dark mode toggle
 4. Font size controls (A-/A+) with presets (XS/S/M/L/XL)
@@ -112,8 +112,7 @@ Prerequisites:
 
 ## Subtitle File Naming Convention
 
-- `{id}_{title}_zh-TW_visual.srt` — OCR-extracted zh-TW subtitles (primary, curated)
-- `{id}_{title}_jp_youtube_autogen.srt` — YouTube auto-generated Japanese (reference only)
+- `{id}_{title}_en-us_visual.srt` — OCR-extracted en-us subtitles (primary, curated)
 
 Where `{id}` is the lesson number (e.g., `1-1`, `7-3`) and `{title}` is the
 canonical lesson title from the course curriculum.
@@ -122,4 +121,4 @@ canonical lesson title from the course curriculum.
 
 - Deployed from `main` branch
 - `.nojekyll` file present to bypass Jekyll processing
-- `index.html` is a symlink to `科學的大腦鍛鍊法_transcript.html`
+- `index.html` is a symlink to `打造第二大腦，資訊超載時代的高效能知識管理術_transcript.html`

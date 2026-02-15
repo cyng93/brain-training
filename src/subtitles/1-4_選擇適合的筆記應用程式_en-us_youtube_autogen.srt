@@ -1,0 +1,324 @@
+1
+00:00:02,480 --> 00:00:06,480
+We've now introduced you to notes, the
+
+2
+00:00:04,880 --> 00:00:09,519
+knowledge building blocks that come
+
+3
+00:00:06,480 --> 00:00:11,280
+together to manifest your best thinking
+
+4
+00:00:09,519 --> 00:00:13,840
+inside your second brain. It's important
+
+5
+00:00:11,280 --> 00:00:16,800
+to note that when I say second brain, I
+
+6
+00:00:13,840 --> 00:00:19,119
+don't just mean your note-taking app. In
+
+7
+00:00:16,800 --> 00:00:21,760
+fact, a second brain is made up of all
+
+8
+00:00:19,119 --> 00:00:23,680
+the tools you use to interact with
+
+9
+00:00:21,760 --> 00:00:26,080
+information. If you have a to-do list or
+
+10
+00:00:23,680 --> 00:00:28,560
+a task manager app, that's part of your
+
+11
+00:00:26,080 --> 00:00:30,800
+second brain. Your digital calendar,
+
+12
+00:00:28,560 --> 00:00:34,000
+your email, or your Kindle are all part
+
+13
+00:00:30,800 --> 00:00:36,000
+of your extended second brain. But out
+
+14
+00:00:34,000 --> 00:00:37,760
+of all of these potential apps, I
+
+15
+00:00:36,000 --> 00:00:40,160
+recommend you think of your note-taking
+
+16
+00:00:37,760 --> 00:00:42,399
+app as the centerpiece of your second
+
+17
+00:00:40,160 --> 00:00:45,280
+brain. Note-taking apps allow you to
+
+18
+00:00:42,399 --> 00:00:47,680
+save all kinds of media. Think about how
+
+19
+00:00:45,280 --> 00:00:50,640
+a paper notebook doesn't just have to
+
+20
+00:00:47,680 --> 00:00:53,680
+contain journaling or simple notes. It
+
+21
+00:00:50,640 --> 00:00:56,640
+could contain drawings and sketches,
+
+22
+00:00:53,680 --> 00:00:59,440
+quotes and ideas, and even a photo or a
+
+23
+00:00:56,640 --> 00:01:02,719
+post-it note. Your notes app can store a
+
+24
+00:00:59,440 --> 00:01:05,119
+wide variety of media all in one place,
+
+25
+00:01:02,719 --> 00:01:07,920
+so you never have to wonder where to put
+
+26
+00:01:05,119 --> 00:01:11,119
+something. Second, a notes app allows
+
+27
+00:01:07,920 --> 00:01:14,159
+your information to stay informal. Notes
+
+28
+00:01:11,119 --> 00:01:16,799
+are messy and DIY. As long as they work
+
+29
+00:01:14,159 --> 00:01:18,799
+for you, you don't need perfect spelling
+
+30
+00:01:16,799 --> 00:01:21,520
+or for them to look good. Unlike a more
+
+31
+00:01:18,799 --> 00:01:24,240
+precise app, for example, a calendar or
+
+32
+00:01:21,520 --> 00:01:26,960
+a company database, the information
+
+33
+00:01:24,240 --> 00:01:29,040
+doesn't need to be precisely entered.
+
+34
+00:01:26,960 --> 00:01:31,680
+You can just create a note and start
+
+35
+00:01:29,040 --> 00:01:33,920
+jotting things down as they come to you.
+
+36
+00:01:31,680 --> 00:01:36,560
+Third, your notes app allows your
+
+37
+00:01:33,920 --> 00:01:39,520
+information to stay open-ended. When you
+
+38
+00:01:36,560 --> 00:01:41,840
+take some notes, you have no idea where
+
+39
+00:01:39,520 --> 00:01:44,000
+that information will end up or what
+
+40
+00:01:41,840 --> 00:01:46,799
+you'll ultimately do with it. It might
+
+41
+00:01:44,000 --> 00:01:49,759
+change form multiple times from a simple
+
+42
+00:01:46,799 --> 00:01:53,119
+note to a slide deck, a spreadsheet or a
+
+43
+00:01:49,759 --> 00:01:56,159
+video. Who knows? Notes are ideal for
+
+44
+00:01:53,119 --> 00:01:58,399
+free form exploration of your ideas and
+
+45
+00:01:56,159 --> 00:02:00,399
+adapting them over time to multiple
+
+46
+00:01:58,399 --> 00:02:01,759
+formats. The important thing is to
+
+47
+00:02:00,399 --> 00:02:04,320
+capture your thoughts in the first
+
+48
+00:02:01,759 --> 00:02:07,200
+place, even if you don't have an end in
+
+49
+00:02:04,320 --> 00:02:09,360
+mind. Finally, notetaking apps allow you
+
+50
+00:02:07,200 --> 00:02:11,440
+to stay actionoriented.
+
+51
+00:02:09,360 --> 00:02:14,160
+Your note-taking app shouldn't become
+
+52
+00:02:11,440 --> 00:02:16,160
+just a personal wiki or library. Your
+
+53
+00:02:14,160 --> 00:02:18,560
+notes are designed to help you quickly
+
+54
+00:02:16,160 --> 00:02:21,360
+capture whatever thoughts come to mind
+
+55
+00:02:18,560 --> 00:02:24,160
+so you can remain focused on the task at
+
+56
+00:02:21,360 --> 00:02:26,239
+hand. Your goal is to focus your efforts
+
+57
+00:02:24,160 --> 00:02:29,520
+and keep moving toward what is calling
+
+58
+00:02:26,239 --> 00:02:32,319
+you, not to create a comprehensive
+
+59
+00:02:29,520 --> 00:02:35,200
+library of your thoughts. It has to be
+
+60
+00:02:32,319 --> 00:02:37,360
+useful to you now. So why take notes
+
+61
+00:02:35,200 --> 00:02:39,599
+using an app at all? Why not just use
+
+62
+00:02:37,360 --> 00:02:42,800
+paper? When you make your notes digital,
+
+63
+00:02:39,599 --> 00:02:44,640
+you get a few really powerful benefits.
+
+64
+00:02:42,800 --> 00:02:47,519
+You can search your notes, share them
+
+65
+00:02:44,640 --> 00:02:49,760
+with others, back them up, and even sync
+
+66
+00:02:47,519 --> 00:02:51,840
+them between multiple devices, none of
+
+67
+00:02:49,760 --> 00:02:54,239
+which is possible with a physical
+
+68
+00:02:51,840 --> 00:02:56,720
+notebook. Digital notes let you be an
+
+69
+00:02:54,239 --> 00:02:59,200
+artist in your thinking and capturing
+
+70
+00:02:56,720 --> 00:03:01,440
+while being a scientist in the rigor and
+
+71
+00:02:59,200 --> 00:03:03,920
+reliability with which you use what
+
+72
+00:03:01,440 --> 00:03:05,680
+you've captured, all using the power of
+
+73
+00:03:03,920 --> 00:03:07,519
+software. Here's the most important
+
+74
+00:03:05,680 --> 00:03:10,400
+thing to remember. While your notes app
+
+75
+00:03:07,519 --> 00:03:13,040
+is important, you don't have to find the
+
+76
+00:03:10,400 --> 00:03:15,440
+perfect app before you start taking
+
+77
+00:03:13,040 --> 00:03:18,319
+notes. It's not about having the perfect
+
+78
+00:03:15,440 --> 00:03:20,560
+tools, which I promise you don't exist.
+
+79
+00:03:18,319 --> 00:03:23,519
+It's about having reliable tools and
+
+80
+00:03:20,560 --> 00:03:25,840
+most of all a consistent system for how
+
+81
+00:03:23,519 --> 00:03:25,840
+you use
+

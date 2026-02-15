@@ -1,0 +1,472 @@
+1
+00:00:00,440 --> 00:00:06,160
+[Music]
+
+2
+00:00:03,919 --> 00:00:08,880
+Capturing what resonates into your
+
+3
+00:00:06,160 --> 00:00:11,120
+second brain is an incredible asset for
+
+4
+00:00:08,880 --> 00:00:13,360
+any individual. But if you have a job
+
+5
+00:00:11,120 --> 00:00:15,280
+separate from your personal life, should
+
+6
+00:00:13,360 --> 00:00:17,039
+you capture your work notes in your
+
+7
+00:00:15,280 --> 00:00:18,960
+second brain? Should you have a second
+
+8
+00:00:17,039 --> 00:00:21,439
+one for your work versus your personal
+
+9
+00:00:18,960 --> 00:00:23,680
+life? Or should you just contribute to
+
+10
+00:00:21,439 --> 00:00:26,240
+or create a second brain for your entire
+
+11
+00:00:23,680 --> 00:00:28,320
+organization? I believe that every
+
+12
+00:00:26,240 --> 00:00:30,800
+knowledge worker should have their own
+
+13
+00:00:28,320 --> 00:00:33,520
+second brain with knowledge relevant to
+
+14
+00:00:30,800 --> 00:00:35,600
+them. If your work and personal life are
+
+15
+00:00:33,520 --> 00:00:37,520
+tightly integrated, this can be the same
+
+16
+00:00:35,600 --> 00:00:39,600
+place for both. Or if they're more
+
+17
+00:00:37,520 --> 00:00:42,320
+separate, you can designate certain
+
+18
+00:00:39,600 --> 00:00:44,399
+areas or folders as worksp specific. If
+
+19
+00:00:42,320 --> 00:00:46,719
+you're using your second brain at work,
+
+20
+00:00:44,399 --> 00:00:48,559
+your employer may limit which app you
+
+21
+00:00:46,719 --> 00:00:50,160
+can use and what goes in it. In that
+
+22
+00:00:48,559 --> 00:00:52,719
+case, you'll likely have to separate
+
+23
+00:00:50,160 --> 00:00:54,399
+your work and personal note-taking apps.
+
+24
+00:00:52,719 --> 00:00:56,399
+Even if your company has a shared
+
+25
+00:00:54,399 --> 00:00:58,960
+platform for knowledge management,
+
+26
+00:00:56,399 --> 00:01:01,440
+having your own private area for notes,
+
+27
+00:00:58,960 --> 00:01:03,199
+not for anyone else's consumption,
+
+28
+00:01:01,440 --> 00:01:05,760
+should still be your number one
+
+29
+00:01:03,199 --> 00:01:07,760
+priority. Why? The truth is, while a
+
+30
+00:01:05,760 --> 00:01:10,000
+great shared knowledge bank can be an
+
+31
+00:01:07,760 --> 00:01:12,320
+essential strength for almost any modern
+
+32
+00:01:10,000 --> 00:01:14,640
+company, the way most companies do it is
+
+33
+00:01:12,320 --> 00:01:17,200
+all wrong. Here's how it usually goes. A
+
+34
+00:01:14,640 --> 00:01:19,840
+wiki or knowledge base is created one
+
+35
+00:01:17,200 --> 00:01:22,640
+day out of the blue and staff are told
+
+36
+00:01:19,840 --> 00:01:24,640
+to share their knowledge by inputting
+
+37
+00:01:22,640 --> 00:01:26,320
+what they know. On the surface, this
+
+38
+00:01:24,640 --> 00:01:29,280
+seems like a perfectly reasonable
+
+39
+00:01:26,320 --> 00:01:32,640
+proposition. But you see, it takes a lot
+
+40
+00:01:29,280 --> 00:01:35,040
+of time and effort to articulate one's
+
+41
+00:01:32,640 --> 00:01:36,799
+knowledge in a form that can be easily
+
+42
+00:01:35,040 --> 00:01:38,960
+understood by other people. And
+
+43
+00:01:36,799 --> 00:01:41,680
+typically companies don't train their
+
+44
+00:01:38,960 --> 00:01:43,439
+teams on the best practices to make sure
+
+45
+00:01:41,680 --> 00:01:45,200
+that the resources they do create are
+
+46
+00:01:43,439 --> 00:01:47,360
+useful to everyone. While this course
+
+47
+00:01:45,200 --> 00:01:49,680
+doesn't cover in full detail how to
+
+48
+00:01:47,360 --> 00:01:51,520
+build an organization second brain, here
+
+49
+00:01:49,680 --> 00:01:53,040
+are a few principles that are important
+
+50
+00:01:51,520 --> 00:01:55,840
+if you want to do it the right way.
+
+51
+00:01:53,040 --> 00:01:58,240
+First, make sure everyone is aligned on
+
+52
+00:01:55,840 --> 00:01:59,840
+the organizing framework you're using. I
+
+53
+00:01:58,240 --> 00:02:01,680
+recommend using my parah method
+
+54
+00:01:59,840 --> 00:02:03,280
+described later in this course. Make
+
+55
+00:02:01,680 --> 00:02:05,840
+sure that you create a document that
+
+56
+00:02:03,280 --> 00:02:08,160
+describes your team's best practices in
+
+57
+00:02:05,840 --> 00:02:10,640
+clear detail and add it to your shared
+
+58
+00:02:08,160 --> 00:02:12,800
+knowledge base prominently. Second, make
+
+59
+00:02:10,640 --> 00:02:15,440
+sure you train your team in how to use
+
+60
+00:02:12,800 --> 00:02:17,680
+your shared organizing method. In fact,
+
+61
+00:02:15,440 --> 00:02:20,080
+I recommend you view creating a group
+
+62
+00:02:17,680 --> 00:02:22,239
+second brain for your team primarily as
+
+63
+00:02:20,080 --> 00:02:25,200
+a training challenge. The implementation
+
+64
+00:02:22,239 --> 00:02:26,720
+begins once the team knows what to do,
+
+65
+00:02:25,200 --> 00:02:28,560
+not when you install a piece of
+
+66
+00:02:26,720 --> 00:02:31,120
+software. The fact that it takes an
+
+67
+00:02:28,560 --> 00:02:33,680
+entire course like this one to explain
+
+68
+00:02:31,120 --> 00:02:36,080
+what a second brain is and how it works
+
+69
+00:02:33,680 --> 00:02:38,560
+should be a clue that even the simplest
+
+70
+00:02:36,080 --> 00:02:41,120
+methods require training. You can't just
+
+71
+00:02:38,560 --> 00:02:43,680
+install a note-taking system on a shared
+
+72
+00:02:41,120 --> 00:02:46,400
+company file system and hope people
+
+73
+00:02:43,680 --> 00:02:49,680
+figure out how to use it well. Third,
+
+74
+00:02:46,400 --> 00:02:52,400
+only store shared projects in the shared
+
+75
+00:02:49,680 --> 00:02:55,120
+second brain space. You absolutely don't
+
+76
+00:02:52,400 --> 00:02:57,120
+want everyone to have access to every
+
+77
+00:02:55,120 --> 00:02:59,840
+person's information. When something is
+
+78
+00:02:57,120 --> 00:03:02,159
+meant only for your personal use, those
+
+79
+00:02:59,840 --> 00:03:04,319
+notes can exist in a very informal
+
+80
+00:03:02,159 --> 00:03:07,200
+state. You don't need to do things like
+
+81
+00:03:04,319 --> 00:03:09,760
+define terms, add headings, or worry
+
+82
+00:03:07,200 --> 00:03:11,760
+about unclear points. However, if you
+
+83
+00:03:09,760 --> 00:03:15,120
+want to share, let's say, some booknotes
+
+84
+00:03:11,760 --> 00:03:17,440
+with even one other person, suddenly the
+
+85
+00:03:15,120 --> 00:03:20,720
+whole situation changes. You now have to
+
+86
+00:03:17,440 --> 00:03:23,440
+add a considerable amount of context and
+
+87
+00:03:20,720 --> 00:03:25,120
+structure to make sure that person has a
+
+88
+00:03:23,440 --> 00:03:27,440
+shot at understanding what your notes
+
+89
+00:03:25,120 --> 00:03:30,720
+contain. Adding context and creating
+
+90
+00:03:27,440 --> 00:03:33,200
+structure is mentally expensive. And
+
+91
+00:03:30,720 --> 00:03:35,840
+every minute you spend adding formality
+
+92
+00:03:33,200 --> 00:03:38,480
+and structure to a document is a minute
+
+93
+00:03:35,840 --> 00:03:40,640
+you're not spending moving your team's
+
+94
+00:03:38,480 --> 00:03:42,720
+projects and goals forward. There is
+
+95
+00:03:40,640 --> 00:03:45,120
+always a trade-off. This goes back to my
+
+96
+00:03:42,720 --> 00:03:46,879
+initial recommendation. All team members
+
+97
+00:03:45,120 --> 00:03:48,799
+should keep their own second brain for
+
+98
+00:03:46,879 --> 00:03:51,519
+their own worknotes, files, and
+
+99
+00:03:48,799 --> 00:03:53,599
+documents. Only when a resource becomes
+
+100
+00:03:51,519 --> 00:03:56,480
+collaborative with multiple people
+
+101
+00:03:53,599 --> 00:03:59,360
+involved should it be moved to a shared
+
+102
+00:03:56,480 --> 00:04:01,519
+area of the company brain with only a
+
+103
+00:03:59,360 --> 00:04:03,760
+small percentage of the organization's
+
+104
+00:04:01,519 --> 00:04:06,159
+overall workload in the shared system.
+
+105
+00:04:03,760 --> 00:04:08,000
+To be clear, the focus of this course is
+
+106
+00:04:06,159 --> 00:04:10,000
+on your own personal knowledge
+
+107
+00:04:08,000 --> 00:04:11,519
+management. There are many other
+
+108
+00:04:10,000 --> 00:04:13,840
+principles to a successful
+
+109
+00:04:11,519 --> 00:04:15,360
+organizational second brain which is
+
+110
+00:04:13,840 --> 00:04:17,440
+outside the scope of what you're
+
+111
+00:04:15,360 --> 00:04:19,040
+learning here. If your organization is
+
+112
+00:04:17,440 --> 00:04:21,040
+serious about building one and needs
+
+113
+00:04:19,040 --> 00:04:23,199
+help, we have many qualified
+
+114
+00:04:21,040 --> 00:04:26,160
+facilitators who are dedicated to
+
+115
+00:04:23,199 --> 00:04:28,800
+helping organizations start and improve
+
+116
+00:04:26,160 --> 00:04:30,639
+their internal knowledge management. If
+
+117
+00:04:28,800 --> 00:04:33,639
+you're interested, just email us at
+
+118
+00:04:30,639 --> 00:04:33,639
+hello@forlabs.com.
+

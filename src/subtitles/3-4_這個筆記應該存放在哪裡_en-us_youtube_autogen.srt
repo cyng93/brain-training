@@ -1,0 +1,496 @@
+1
+00:00:00,000 --> 00:00:05,520
+[Music]
+
+2
+00:00:03,200 --> 00:00:07,919
+Setting up folders is relatively easy.
+
+3
+00:00:05,520 --> 00:00:10,080
+The harder question is, where do I put
+
+4
+00:00:07,919 --> 00:00:13,200
+this note? Here's the problem. The
+
+5
+00:00:10,080 --> 00:00:16,240
+moment you first capture an idea is the
+
+6
+00:00:13,200 --> 00:00:18,480
+worst time to try and decide what it
+
+7
+00:00:16,240 --> 00:00:20,400
+relates to. First, because you've just
+
+8
+00:00:18,480 --> 00:00:22,480
+seen it for the first time and haven't
+
+9
+00:00:20,400 --> 00:00:24,800
+had any time to ponder its ultimate
+
+10
+00:00:22,480 --> 00:00:27,599
+purpose. But more importantly, because
+
+11
+00:00:24,800 --> 00:00:30,640
+forcing yourself to make decisions every
+
+12
+00:00:27,599 --> 00:00:32,880
+time you capture something adds a lot of
+
+13
+00:00:30,640 --> 00:00:35,280
+friction to the process. This makes the
+
+14
+00:00:32,880 --> 00:00:36,800
+experience mentally taxing and therefore
+
+15
+00:00:35,280 --> 00:00:40,000
+less likely to happen in the first
+
+16
+00:00:36,800 --> 00:00:43,600
+place. This is why it's so important to
+
+17
+00:00:40,000 --> 00:00:46,239
+separate, capture, and organize into two
+
+18
+00:00:43,600 --> 00:00:48,640
+distinct steps. You want to keep what
+
+19
+00:00:46,239 --> 00:00:51,280
+resonates in the moment. Then you want
+
+20
+00:00:48,640 --> 00:00:52,960
+to make a separate decision to decide
+
+21
+00:00:51,280 --> 00:00:55,520
+where to save something for the long
+
+22
+00:00:52,960 --> 00:00:57,680
+term. Most notes apps have an inbox or
+
+23
+00:00:55,520 --> 00:01:00,399
+daily notes section where new notes
+
+24
+00:00:57,680 --> 00:01:01,840
+you've captured are saved until you can
+
+25
+00:01:00,399 --> 00:01:03,600
+revisit them and decide where they
+
+26
+00:01:01,840 --> 00:01:06,159
+belong. Think of it as a waiting room
+
+27
+00:01:03,600 --> 00:01:08,720
+where new ideas live until you are ready
+
+28
+00:01:06,159 --> 00:01:10,560
+to digest them into your second brain.
+
+29
+00:01:08,720 --> 00:01:12,799
+Separating the capturing and organizing
+
+30
+00:01:10,560 --> 00:01:14,960
+of ideas helps you stay present. Notice
+
+31
+00:01:12,799 --> 00:01:16,720
+what resonates and leave the decision of
+
+32
+00:01:14,960 --> 00:01:18,240
+what to do with them to a separate time.
+
+33
+00:01:16,720 --> 00:01:20,320
+You can create your own time of the week
+
+34
+00:01:18,240 --> 00:01:22,400
+or month to process notes. We'll cover
+
+35
+00:01:20,320 --> 00:01:24,400
+my own personal process of how I do this
+
+36
+00:01:22,400 --> 00:01:26,159
+in a weekly review in the final unit of
+
+37
+00:01:24,400 --> 00:01:28,000
+this course. But here's the big idea.
+
+38
+00:01:26,159 --> 00:01:30,080
+Organize when you do have time to
+
+39
+00:01:28,000 --> 00:01:32,079
+process your notes. What you want to do
+
+40
+00:01:30,080 --> 00:01:34,799
+each time you look at a note you've
+
+41
+00:01:32,079 --> 00:01:37,200
+previously saved is to ask yourself, how
+
+42
+00:01:34,799 --> 00:01:39,360
+actionable is this? Thankfully, PAR
+
+43
+00:01:37,200 --> 00:01:41,439
+gives us a built-in checklist for
+
+44
+00:01:39,360 --> 00:01:43,360
+deciding where to put a note. Starting
+
+45
+00:01:41,439 --> 00:01:45,200
+with the first letters and moving down.
+
+46
+00:01:43,360 --> 00:01:47,680
+Start with the first letter of PAR.
+
+47
+00:01:45,200 --> 00:01:49,759
+projects. In which active project, if
+
+48
+00:01:47,680 --> 00:01:51,759
+any, will this be most useful? Am I
+
+49
+00:01:49,759 --> 00:01:54,000
+working on something related to this
+
+50
+00:01:51,759 --> 00:01:56,159
+note in the coming weeks? If there's no
+
+51
+00:01:54,000 --> 00:01:58,719
+active project for that note, continue
+
+52
+00:01:56,159 --> 00:02:00,640
+down your list to areas. In which area
+
+53
+00:01:58,719 --> 00:02:02,399
+that I'm maintaining today, will this
+
+54
+00:02:00,640 --> 00:02:04,159
+information be most useful? Is this
+
+55
+00:02:02,399 --> 00:02:06,240
+helpful for something I'll care about
+
+56
+00:02:04,159 --> 00:02:08,640
+maintaining in the next 6 months? If
+
+57
+00:02:06,240 --> 00:02:10,640
+not, then continue to your resources.
+
+58
+00:02:08,640 --> 00:02:12,239
+Which resource does this belong to? Do I
+
+59
+00:02:10,640 --> 00:02:13,760
+want to create a new resource for this?
+
+60
+00:02:12,239 --> 00:02:15,680
+Is it something I want to keep track of
+
+61
+00:02:13,760 --> 00:02:18,239
+for the future? Do I think I'll have an
+
+62
+00:02:15,680 --> 00:02:21,360
+active interest in this in the next 6 to
+
+63
+00:02:18,239 --> 00:02:23,920
+12 months? If not, the final step is to
+
+64
+00:02:21,360 --> 00:02:26,160
+simply move that note to your archives
+
+65
+00:02:23,920 --> 00:02:28,560
+or even better, delete it outright. In
+
+66
+00:02:26,160 --> 00:02:30,560
+summary, when you go down your PAR list,
+
+67
+00:02:28,560 --> 00:02:33,200
+you are always keeping in mind where
+
+68
+00:02:30,560 --> 00:02:35,360
+will this note be useful the soonest. By
+
+69
+00:02:33,200 --> 00:02:37,440
+placing a note in a project folder, you
+
+70
+00:02:35,360 --> 00:02:39,360
+ensure you'll see it next time you work
+
+71
+00:02:37,440 --> 00:02:41,519
+on that project. By placing it in an
+
+72
+00:02:39,360 --> 00:02:43,280
+area folder, you'll come across it next
+
+73
+00:02:41,519 --> 00:02:45,280
+time you're thinking about that area of
+
+74
+00:02:43,280 --> 00:02:47,120
+your work or life. By placing it in a
+
+75
+00:02:45,280 --> 00:02:49,440
+resource folder, you'll only notice it
+
+76
+00:02:47,120 --> 00:02:51,519
+if and when you decide to dive into that
+
+77
+00:02:49,440 --> 00:02:53,599
+topic and do some reading or research.
+
+78
+00:02:51,519 --> 00:02:55,840
+By placing it in archives, you never
+
+79
+00:02:53,599 --> 00:02:57,680
+need to see it again unless you want to.
+
+80
+00:02:55,840 --> 00:03:00,080
+For example, in a previous lesson, we
+
+81
+00:02:57,680 --> 00:03:01,760
+discussed your 12 favorite problems. The
+
+82
+00:03:00,080 --> 00:03:03,599
+first time you're coming up with your
+
+83
+00:03:01,760 --> 00:03:05,680
+favorite problems, you might consider it
+
+84
+00:03:03,599 --> 00:03:08,159
+to be a project. But once you figure out
+
+85
+00:03:05,680 --> 00:03:10,640
+your 12 problems, you can move that to
+
+86
+00:03:08,159 --> 00:03:13,120
+your resources. It's likely not a note
+
+87
+00:03:10,640 --> 00:03:15,120
+that you are working on actively, but is
+
+88
+00:03:13,120 --> 00:03:16,640
+more of a useful reference to remember
+
+89
+00:03:15,120 --> 00:03:18,800
+some of your favorite problems in the
+
+90
+00:03:16,640 --> 00:03:20,959
+future. Later on, if you start to create
+
+91
+00:03:18,800 --> 00:03:23,120
+notes on one of those problems, you can
+
+92
+00:03:20,959 --> 00:03:25,200
+create a resource folder for that
+
+93
+00:03:23,120 --> 00:03:27,200
+specific problem. If you end up starting
+
+94
+00:03:25,200 --> 00:03:29,680
+a project related to that problem one
+
+95
+00:03:27,200 --> 00:03:31,920
+day, you can move that resource folder
+
+96
+00:03:29,680 --> 00:03:33,920
+over into your projects until it's
+
+97
+00:03:31,920 --> 00:03:36,560
+complete, in which case it goes back
+
+98
+00:03:33,920 --> 00:03:38,799
+into resources or into archives. As you
+
+99
+00:03:36,560 --> 00:03:40,720
+can see, it's not the kind of notes that
+
+100
+00:03:38,799 --> 00:03:42,799
+matter. It's whether you're actively
+
+101
+00:03:40,720 --> 00:03:45,840
+focused on something related to those
+
+102
+00:03:42,799 --> 00:03:48,159
+notes. So the notes can and should move
+
+103
+00:03:45,840 --> 00:03:49,760
+around your paras system based on how
+
+104
+00:03:48,159 --> 00:03:52,480
+important they are to you at any given
+
+105
+00:03:49,760 --> 00:03:54,640
+time, how actionable they are based on
+
+106
+00:03:52,480 --> 00:03:56,799
+this particular season in your life.
+
+107
+00:03:54,640 --> 00:03:59,120
+They don't belong in one spot forever.
+
+108
+00:03:56,799 --> 00:04:00,640
+They move around and change just as your
+
+109
+00:03:59,120 --> 00:04:02,640
+life does. While this might seem like a
+
+110
+00:04:00,640 --> 00:04:04,640
+time-intensive process, once you start
+
+111
+00:04:02,640 --> 00:04:06,799
+organizing using parah, categorizing
+
+112
+00:04:04,640 --> 00:04:08,640
+your notes will quickly become second
+
+113
+00:04:06,799 --> 00:04:10,799
+nature. You'll know your projects and
+
+114
+00:04:08,640 --> 00:04:12,799
+areas because you use them so often, and
+
+115
+00:04:10,799 --> 00:04:14,879
+your resources and archives can have
+
+116
+00:04:12,799 --> 00:04:17,359
+very little organization, making them
+
+117
+00:04:14,879 --> 00:04:19,359
+extremely lowmaintenance. It can be so
+
+118
+00:04:17,359 --> 00:04:21,919
+easy to let our projects and goals
+
+119
+00:04:19,359 --> 00:04:24,800
+stagnate when life gets busy. PAR pulls
+
+120
+00:04:21,919 --> 00:04:27,840
+your distant dreams into the here and
+
+121
+00:04:24,800 --> 00:04:30,000
+now by helping you see that you already
+
+122
+00:04:27,840 --> 00:04:32,880
+have a lot of the information you need
+
+123
+00:04:30,000 --> 00:04:36,800
+to get started at your fingertips in
+
+124
+00:04:32,880 --> 00:04:36,800
+your second brain system.
+

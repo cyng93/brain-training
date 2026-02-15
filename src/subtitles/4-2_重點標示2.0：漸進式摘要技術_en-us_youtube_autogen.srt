@@ -1,0 +1,360 @@
+1
+00:00:00,000 --> 00:00:05,040
+[Music]
+
+2
+00:00:03,040 --> 00:00:07,759
+To enhance the discoverability of your
+
+3
+00:00:05,040 --> 00:00:09,679
+notes, we can turn to a simple habit you
+
+4
+00:00:07,759 --> 00:00:11,920
+probably remember from school.
+
+5
+00:00:09,679 --> 00:00:13,840
+Highlighting the most important points.
+
+6
+00:00:11,920 --> 00:00:16,560
+Highlighting is an activity that
+
+7
+00:00:13,840 --> 00:00:19,039
+everyone understands. Takes hardly any
+
+8
+00:00:16,560 --> 00:00:21,039
+additional effort and works in any app
+
+9
+00:00:19,039 --> 00:00:22,880
+you might use. But instead of only one
+
+10
+00:00:21,039 --> 00:00:25,760
+round of highlighting, I'll teach you a
+
+11
+00:00:22,880 --> 00:00:27,599
+method of layering several on top of one
+
+12
+00:00:25,760 --> 00:00:30,000
+another. I call this technique
+
+13
+00:00:27,599 --> 00:00:31,840
+progressive summarization. and it takes
+
+14
+00:00:30,000 --> 00:00:34,719
+advantage of the power of digital notes
+
+15
+00:00:31,840 --> 00:00:36,160
+to make highlights far more useful than
+
+16
+00:00:34,719 --> 00:00:38,320
+anything you did in school. The
+
+17
+00:00:36,160 --> 00:00:40,399
+technique is simple. Save excerpts with
+
+18
+00:00:38,320 --> 00:00:42,000
+the most resonant parts of whatever
+
+19
+00:00:40,399 --> 00:00:44,559
+you're reading or listening to. The
+
+20
+00:00:42,000 --> 00:00:47,440
+parts that are most interesting, useful,
+
+21
+00:00:44,559 --> 00:00:50,160
+personal, or surprising. Then within the
+
+22
+00:00:47,440 --> 00:00:52,559
+excerpts you've captured, you will bold
+
+23
+00:00:50,160 --> 00:00:54,320
+the main points. As a final step, if you
+
+24
+00:00:52,559 --> 00:00:56,960
+come back again to this note, you do
+
+25
+00:00:54,320 --> 00:00:59,280
+this one more time and highlight the
+
+26
+00:00:56,960 --> 00:01:01,280
+most important part of the bolded
+
+27
+00:00:59,280 --> 00:01:03,359
+sections again. By the end of this
+
+28
+00:01:01,280 --> 00:01:05,600
+process, you have three layers of
+
+29
+00:01:03,359 --> 00:01:07,680
+highlighting, allowing your eye to jump
+
+30
+00:01:05,600 --> 00:01:09,280
+straight to the most important parts
+
+31
+00:01:07,680 --> 00:01:10,960
+anytime you visit this note in the
+
+32
+00:01:09,280 --> 00:01:12,560
+future. So, what exactly does this
+
+33
+00:01:10,960 --> 00:01:14,720
+accomplish? Let's look at an example.
+
+34
+00:01:12,560 --> 00:01:17,119
+Here's an article in Psychology Today.
+
+35
+00:01:14,720 --> 00:01:19,600
+Instead of capturing the whole text, I
+
+36
+00:01:17,119 --> 00:01:22,080
+do my first layer of summarization. I
+
+37
+00:01:19,600 --> 00:01:24,560
+capture just the most important quotes.
+
+38
+00:01:22,080 --> 00:01:27,200
+By limiting what I keep to the best,
+
+39
+00:01:24,560 --> 00:01:29,439
+most important, most relevant parts, I'm
+
+40
+00:01:27,200 --> 00:01:31,119
+making all the next steps of distilling
+
+41
+00:01:29,439 --> 00:01:33,040
+much easier. And if I ever need to know
+
+42
+00:01:31,119 --> 00:01:34,960
+the full details, I can always include a
+
+43
+00:01:33,040 --> 00:01:36,479
+link to the original article right there
+
+44
+00:01:34,960 --> 00:01:38,880
+at the bottom. But this is still a lot
+
+45
+00:01:36,479 --> 00:01:41,280
+of information. To further enhance this
+
+46
+00:01:38,880 --> 00:01:43,759
+note's discoverability, I need to add a
+
+47
+00:01:41,280 --> 00:01:45,439
+second layer of distillation. I usually
+
+48
+00:01:43,759 --> 00:01:48,000
+do this when I have free time during
+
+49
+00:01:45,439 --> 00:01:49,759
+breaks or on evenings or weekends when I
+
+50
+00:01:48,000 --> 00:01:51,680
+come across the note while working on
+
+51
+00:01:49,759 --> 00:01:54,240
+other projects or when I don't have the
+
+52
+00:01:51,680 --> 00:01:56,799
+energy for more focused work. So here's
+
+53
+00:01:54,240 --> 00:01:58,799
+layer two bolding the main points within
+
+54
+00:01:56,799 --> 00:02:01,200
+the note. Looking over the bolded parts
+
+55
+00:01:58,799 --> 00:02:03,840
+of the same note here you can see how
+
+56
+00:02:01,200 --> 00:02:06,000
+much easier it is to quickly grasp the
+
+57
+00:02:03,840 --> 00:02:07,680
+gist of this note already. Imagine the
+
+58
+00:02:06,000 --> 00:02:09,679
+difference between reading the original
+
+59
+00:02:07,680 --> 00:02:12,080
+article, which might take 5 to 10
+
+60
+00:02:09,679 --> 00:02:14,239
+minutes of focused attention, versus
+
+61
+00:02:12,080 --> 00:02:15,840
+glancing over these bolded points, which
+
+62
+00:02:14,239 --> 00:02:17,760
+would take less than a minute. Layer
+
+63
+00:02:15,840 --> 00:02:20,160
+three of progressive summarization is
+
+64
+00:02:17,760 --> 00:02:22,400
+only for notes that are especially long,
+
+65
+00:02:20,160 --> 00:02:24,000
+interesting, or valuable. You can see I
+
+66
+00:02:22,400 --> 00:02:26,560
+now used the highlighting feature
+
+67
+00:02:24,000 --> 00:02:28,800
+offered by many notes apps, which paints
+
+68
+00:02:26,560 --> 00:02:30,640
+passages in bright yellow. If your notes
+
+69
+00:02:28,800 --> 00:02:32,560
+app doesn't have a highlighting feature,
+
+70
+00:02:30,640 --> 00:02:34,480
+you can use underlining or another kind
+
+71
+00:02:32,560 --> 00:02:36,640
+of formatting instead. The combined
+
+72
+00:02:34,480 --> 00:02:38,800
+bolded and highlighted sections should
+
+73
+00:02:36,640 --> 00:02:40,959
+be just one or two sentences each, but
+
+74
+00:02:38,800 --> 00:02:43,040
+these passages capture the message of
+
+75
+00:02:40,959 --> 00:02:44,400
+the original source beautifully. Now,
+
+76
+00:02:43,040 --> 00:02:46,400
+when I come across this note in the
+
+77
+00:02:44,400 --> 00:02:48,480
+future, I'll be able to decide in the
+
+78
+00:02:46,400 --> 00:02:50,560
+blink of an eye whether this source is
+
+79
+00:02:48,480 --> 00:02:52,319
+relevant to my needs. If it is, I'll
+
+80
+00:02:50,560 --> 00:02:54,319
+have all the additional details and
+
+81
+00:02:52,319 --> 00:02:56,080
+context I need to remember it right in
+
+82
+00:02:54,319 --> 00:02:57,920
+front of me, as well as the link to the
+
+83
+00:02:56,080 --> 00:03:01,200
+original article to check the source.
+
+84
+00:02:57,920 --> 00:03:03,519
+Remember, speed is everything when it
+
+85
+00:03:01,200 --> 00:03:05,360
+comes to discovering your past notes.
+
+86
+00:03:03,519 --> 00:03:07,360
+You have a limited amount of time and
+
+87
+00:03:05,360 --> 00:03:09,920
+energy. And the faster you can move
+
+88
+00:03:07,360 --> 00:03:12,959
+through your notes, the more diverse and
+
+89
+00:03:09,920 --> 00:03:15,519
+interesting ideas you can collect and
+
+90
+00:03:12,959 --> 00:03:15,519
+connect
+

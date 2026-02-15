@@ -1,0 +1,316 @@
+1
+00:00:01,090 --> 00:00:04,480
+[Music]
+
+2
+00:00:02,240 --> 00:00:07,440
+I believe one of our most valuable
+
+3
+00:00:04,480 --> 00:00:09,519
+assets is the information we've
+
+4
+00:00:07,440 --> 00:00:12,400
+accumulated over time through our
+
+5
+00:00:09,519 --> 00:00:15,120
+reading, our learning, our research, and
+
+6
+00:00:12,400 --> 00:00:17,520
+life experiences in general. But where
+
+7
+00:00:15,120 --> 00:00:20,480
+does all that knowledge live? Where does
+
+8
+00:00:17,520 --> 00:00:22,400
+it go once it's created or discovered?
+
+9
+00:00:20,480 --> 00:00:24,640
+When you're building a second brain,
+
+10
+00:00:22,400 --> 00:00:27,599
+your notes are where you keep your most
+
+11
+00:00:24,640 --> 00:00:31,119
+important knowledge. But what exactly is
+
+12
+00:00:27,599 --> 00:00:33,280
+a note? For our purposes, a note is a
+
+13
+00:00:31,119 --> 00:00:36,239
+knowledge building block. It is a
+
+14
+00:00:33,280 --> 00:00:38,239
+discrete unit of information interpreted
+
+15
+00:00:36,239 --> 00:00:40,879
+through your unique perspective and
+
+16
+00:00:38,239 --> 00:00:43,440
+stored outside your head. In a digital
+
+17
+00:00:40,879 --> 00:00:46,000
+note-taking app, your second brain, you
+
+18
+00:00:43,440 --> 00:00:48,879
+can store anything as a note. A passage
+
+19
+00:00:46,000 --> 00:00:51,120
+from a book, a photo or image from the
+
+20
+00:00:48,879 --> 00:00:53,039
+web, or your own thoughts on a topic
+
+21
+00:00:51,120 --> 00:00:54,800
+you're learning about. The length and
+
+22
+00:00:53,039 --> 00:00:56,800
+format don't matter. If a piece of
+
+23
+00:00:54,800 --> 00:00:59,280
+content has been interpreted through
+
+24
+00:00:56,800 --> 00:01:02,239
+your lens, curated according to your
+
+25
+00:00:59,280 --> 00:01:04,640
+taste, translated into your own words,
+
+26
+00:01:02,239 --> 00:01:07,600
+or drawn from your life experience, then
+
+27
+00:01:04,640 --> 00:01:09,840
+it qualifies as a note. And all you have
+
+28
+00:01:07,600 --> 00:01:12,400
+to do at that point is store your note
+
+29
+00:01:09,840 --> 00:01:14,240
+in its new digital home. But what does
+
+30
+00:01:12,400 --> 00:01:16,320
+this look like practically? Different
+
+31
+00:01:14,240 --> 00:01:18,560
+digital notes apps have different ways
+
+32
+00:01:16,320 --> 00:01:20,400
+that they shape your notes. Let's start
+
+33
+00:01:18,560 --> 00:01:22,720
+by looking at the most traditional
+
+34
+00:01:20,400 --> 00:01:24,720
+version of a digital note. Here's a note
+
+35
+00:01:22,720 --> 00:01:27,040
+in Apple Notes, an app that comes
+
+36
+00:01:24,720 --> 00:01:29,360
+pre-installed with every Apple computer
+
+37
+00:01:27,040 --> 00:01:32,079
+and mobile device. This is a fairly
+
+38
+00:01:29,360 --> 00:01:34,320
+traditional idea of a digital note. If
+
+39
+00:01:32,079 --> 00:01:36,799
+you hit this button, it creates an empty
+
+40
+00:01:34,320 --> 00:01:39,280
+note called new note. You can add a
+
+41
+00:01:36,799 --> 00:01:42,640
+title to the note, write details, or
+
+42
+00:01:39,280 --> 00:01:44,960
+ideas, or drop in a screenshot, photo,
+
+43
+00:01:42,640 --> 00:01:47,200
+or document for future reference. You
+
+44
+00:01:44,960 --> 00:01:49,360
+can put it in a folder, or just create
+
+45
+00:01:47,200 --> 00:01:51,119
+individual notes and search them later.
+
+46
+00:01:49,360 --> 00:01:53,439
+It's simple and it works great. Here's
+
+47
+00:01:51,119 --> 00:01:55,600
+what that looks like in Evernote. A
+
+48
+00:01:53,439 --> 00:01:58,159
+slightly more robust note-taking app
+
+49
+00:01:55,600 --> 00:02:00,159
+that adds a few useful features. Here
+
+50
+00:01:58,159 --> 00:02:02,399
+you'll see a similar structure.
+
+51
+00:02:00,159 --> 00:02:04,479
+Individual notes and folders for those
+
+52
+00:02:02,399 --> 00:02:06,799
+notes which in Evernote are called
+
+53
+00:02:04,479 --> 00:02:08,800
+notebooks. There's a specific structure
+
+54
+00:02:06,799 --> 00:02:10,479
+to how I organize these folders which
+
+55
+00:02:08,800 --> 00:02:12,879
+we'll talk about in unit 3 of the
+
+56
+00:02:10,479 --> 00:02:14,480
+course. But for now, hold tight. In the
+
+57
+00:02:12,879 --> 00:02:17,280
+rest of this course, I'm going to show
+
+58
+00:02:14,480 --> 00:02:19,520
+you examples primarily in Evernote and
+
+59
+00:02:17,280 --> 00:02:21,760
+Apple Notes because they are some of the
+
+60
+00:02:19,520 --> 00:02:23,840
+simplest, most easily understood notes
+
+61
+00:02:21,760 --> 00:02:25,840
+apps available. No matter what tool you
+
+62
+00:02:23,840 --> 00:02:27,920
+choose, the key is to find something
+
+63
+00:02:25,840 --> 00:02:30,160
+that works for you, something that
+
+64
+00:02:27,920 --> 00:02:32,080
+enables you to capture your ideas and
+
+65
+00:02:30,160 --> 00:02:34,879
+insights quickly and easily for your
+
+66
+00:02:32,080 --> 00:02:37,760
+future self. And like Lego blocks, any
+
+67
+00:02:34,879 --> 00:02:40,319
+of these notes can be rapidly retrieved,
+
+68
+00:02:37,760 --> 00:02:43,040
+moved around, assembled, and reassembled
+
+69
+00:02:40,319 --> 00:02:45,840
+into new forms without requiring you to
+
+70
+00:02:43,040 --> 00:02:47,440
+invent anything from scratch. No longer
+
+71
+00:02:45,840 --> 00:02:50,239
+do we have to write our thoughts on
+
+72
+00:02:47,440 --> 00:02:53,200
+post-its or paper notepads that are
+
+73
+00:02:50,239 --> 00:02:55,440
+fragile, easy to lose, and impossible to
+
+74
+00:02:53,200 --> 00:02:58,000
+search. Notes are no longer just
+
+75
+00:02:55,440 --> 00:03:00,400
+throwaway scraps of paper. There are
+
+76
+00:02:58,000 --> 00:03:02,959
+building blocks of knowledge. And once
+
+77
+00:03:00,400 --> 00:03:05,370
+you start taking effective notes, there
+
+78
+00:03:02,959 --> 00:03:07,479
+are no limits to where they can take
+
+79
+00:03:05,370 --> 00:03:07,479
+[Music]
+
