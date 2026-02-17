@@ -135,7 +135,7 @@ def generate_markdown() -> str:
         lines.append("")
         # Insert transcript with each subtitle line separated by newline
         for tl in v["lines"]:
-            lines.append(tl)
+            lines.append(tl["text"])
             lines.append("")
         lines.append("---")
         lines.append("")
@@ -167,11 +167,14 @@ def generate_html() -> str:
         )
 
         summary = SUMMARIES.get(vid, "")
-        transcript_paras = "\n".join(f"<p>{line}</p>" for line in v["lines"])
+        transcript_paras = "\n".join(
+            f'<p data-start="{line["start"]}" data-end="{line["end"]}">{line["text"]}</p>'
+            for line in v["lines"]
+        )
         yt_id = VIDEO_YT_IDS.get(vid, "")
         yt_embed = ""
         if yt_id:
-            yt_embed = f"""<div class="yt-thumb" onclick="loadVideo(this, '{yt_id}')" data-yt="{yt_id}">
+            yt_embed = f"""<div class="yt-thumb" onclick="loadVideo(this, '{yt_id}', '{vid}')" data-yt="{yt_id}">
         <img src="https://img.youtube.com/vi/{yt_id}/hqdefault.jpg" alt="{v['full_title']}" loading="lazy">
         <span class="yt-play">▶</span>
       </div>"""
@@ -182,9 +185,9 @@ def generate_html() -> str:
       <p class="summary">{summary}</p>
       <p class="meta">字幕數：{v["entry_count"]}</p>
       {yt_embed}
-      <details>
+      <details id="details-{vid}">
         <summary>展開完整逐字稿</summary>
-        <div class="transcript">{transcript_paras}</div>
+        <div class="transcript" id="transcript-{vid}">{transcript_paras}</div>
       </details>
     </section>""")
 
@@ -388,9 +391,9 @@ nav.toc a:hover {{
   box-shadow: 0 2px 8px rgba(0,0,0,0.15);
 }}
 .video-container iframe {{
-  position: absolute;
+  position: absolute !important;
   top: 0; left: 0;
-  width: 100%; height: 100%;
+  width: 100% !important; height: 100% !important;
   border: 0;
 }}
 details {{
@@ -482,6 +485,19 @@ footer {{
   color: var(--meta);
   min-width: 2.5rem;
   text-align: center;
+}}
+/* Karaoke subtitle sync */
+.transcript p.active-line {{
+  background: linear-gradient(90deg, rgba(255,165,0,0.35), rgba(255,200,0,0.12) 100%);
+  border-left: 4px solid #ff8800;
+  padding-left: 12px;
+  margin-left: -4px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}}
+[data-theme="dark"] .transcript p.active-line {{
+  background: linear-gradient(90deg, rgba(255,165,0,0.25), rgba(255,180,0,0.08) 100%);
+  border-left-color: #ff9900;
 }}
 @media (max-width: 600px) {{
   .container {{ padding: 1rem; }}
@@ -700,24 +716,135 @@ body.sidebar-open #toc-toggle {{
 </div>
 
 <script>
-// Click-to-load YouTube player (replaces thumbnail with iframe)
-function loadVideo(el, ytId) {{
-  const container = document.createElement('div');
+// --- YouTube iframe API integration for karaoke subtitle sync ---
+var ytApiReady = false;
+var ytApiCallbacks = [];
+var activePlayers = {{}};
+var activeVideoId = null;
+var highlightInterval = null;
+var lastHighlightedLine = null;
+
+// Load YouTube iframe API
+(function() {{
+  var tag = document.createElement('script');
+  tag.src = 'https://www.youtube.com/iframe_api';
+  var first = document.getElementsByTagName('script')[0];
+  first.parentNode.insertBefore(tag, first);
+}})();
+
+function onYouTubeIframeAPIReady() {{
+  ytApiReady = true;
+  ytApiCallbacks.forEach(function(cb) {{ cb(); }});
+  ytApiCallbacks = [];
+}}
+
+// Click-to-load YouTube player (replaces thumbnail with YT.Player)
+function loadVideo(el, ytId, videoId) {{
+  var container = document.createElement('div');
   container.className = 'video-container';
-  container.innerHTML = '<iframe width="560" height="315"'
-    + ' src="https://www.youtube.com/embed/' + ytId + '?autoplay=1"'
-    + ' title="YouTube video player" frameborder="0"'
-    + ' allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"'
-    + ' referrerpolicy="strict-origin-when-cross-origin"'
-    + ' allowfullscreen></iframe>';
+  var playerDiv = document.createElement('div');
+  playerDiv.id = 'player-' + videoId;
+  container.appendChild(playerDiv);
   el.replaceWith(container);
+
   // Auto-expand transcript and make it scrollable
-  const section = container.closest('.video-section');
+  var section = container.closest('.video-section');
   if (section) {{
-    const details = section.querySelector('details');
-    const transcript = section.querySelector('.transcript');
+    var details = section.querySelector('details');
+    var transcript = section.querySelector('.transcript');
     if (details) details.open = true;
     if (transcript) transcript.classList.add('scrollable');
+  }}
+
+  function initPlayer() {{
+    var player = new YT.Player('player-' + videoId, {{
+      width: '100%',
+      height: '100%',
+      videoId: ytId,
+      playerVars: {{
+        autoplay: 1,
+        enablejsapi: 1
+      }},
+      events: {{
+        onStateChange: function(event) {{
+          onPlayerStateChange(event, videoId);
+        }}
+      }}
+    }});
+    activePlayers[videoId] = player;
+  }}
+
+  if (ytApiReady) {{
+    initPlayer();
+  }} else {{
+    ytApiCallbacks.push(initPlayer);
+  }}
+}}
+
+function onPlayerStateChange(event, videoId) {{
+  if (event.data === YT.PlayerState.PLAYING) {{
+    activeVideoId = videoId;
+    startHighlighting(videoId);
+  }} else if (event.data === YT.PlayerState.PAUSED || event.data === YT.PlayerState.ENDED) {{
+    stopHighlighting();
+  }}
+}}
+
+function startHighlighting(videoId) {{
+  stopHighlighting();
+  var details = document.getElementById('details-' + videoId);
+  if (!details || !details.open) return;
+  highlightInterval = setInterval(function() {{
+    updateHighlight(videoId);
+  }}, 250);
+}}
+
+function stopHighlighting() {{
+  if (highlightInterval) {{
+    clearInterval(highlightInterval);
+    highlightInterval = null;
+  }}
+  if (lastHighlightedLine) {{
+    lastHighlightedLine.classList.remove('active-line');
+    lastHighlightedLine = null;
+  }}
+}}
+
+function updateHighlight(videoId) {{
+  var player = activePlayers[videoId];
+  if (!player || typeof player.getCurrentTime !== 'function') return;
+
+  var details = document.getElementById('details-' + videoId);
+  if (!details || !details.open) {{
+    stopHighlighting();
+    return;
+  }}
+
+  var currentTime = player.getCurrentTime();
+  var transcript = document.getElementById('transcript-' + videoId);
+  if (!transcript) return;
+
+  var lines = transcript.querySelectorAll('p[data-start]');
+  var found = null;
+  for (var i = 0; i < lines.length; i++) {{
+    var start = parseFloat(lines[i].getAttribute('data-start'));
+    var end = parseFloat(lines[i].getAttribute('data-end'));
+    if (currentTime >= start && currentTime < end) {{
+      found = lines[i];
+      break;
+    }}
+  }}
+
+  if (found && found !== lastHighlightedLine) {{
+    if (lastHighlightedLine) lastHighlightedLine.classList.remove('active-line');
+    found.classList.add('active-line');
+    // Scroll within the transcript container, not the page
+    var scrollTarget = found.offsetTop - transcript.offsetTop - transcript.clientHeight / 2 + found.clientHeight / 2;
+    transcript.scrollTo({{ top: scrollTarget, behavior: 'smooth' }});
+    lastHighlightedLine = found;
+  }} else if (!found && lastHighlightedLine) {{
+    lastHighlightedLine.classList.remove('active-line');
+    lastHighlightedLine = null;
   }}
 }}
 
@@ -962,6 +1089,18 @@ document.addEventListener('DOMContentLoaded', () => {{
 
   // Init observer
   initSidebarObserver();
+
+  // Karaoke sync: listen for transcript toggle
+  document.querySelectorAll('details[id^="details-"]').forEach(function(det) {{
+    det.addEventListener('toggle', function() {{
+      var videoId = this.id.replace('details-', '');
+      if (this.open && activeVideoId === videoId) {{
+        startHighlighting(videoId);
+      }} else if (!this.open && activeVideoId === videoId) {{
+        stopHighlighting();
+      }}
+    }});
+  }});
 }});
 </script>
 </body>

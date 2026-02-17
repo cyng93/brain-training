@@ -89,39 +89,65 @@ VIDEOS = [
 SRT_SUFFIX = "_zh-TW_visual.srt"
 
 
-def parse_srt(filepath: Path) -> list[str]:
-    """Parse SRT file and return list of subtitle text lines (no timestamps/numbers)."""
+def parse_timestamp(ts: str) -> float:
+    """Convert SRT timestamp 'HH:MM:SS,mmm' to seconds."""
+    match = re.match(r"(\d{2}):(\d{2}):(\d{2}),(\d{3})", ts.strip())
+    if not match:
+        return 0.0
+    h, m, s, ms = map(int, match.groups())
+    return h * 3600 + m * 60 + s + ms / 1000.0
+
+
+def parse_srt(filepath: Path) -> list[dict]:
+    """Parse SRT file and return list of subtitle entries with timestamps.
+
+    Returns:
+        [{"text": str, "start": float, "end": float}, ...]
+    """
     content = filepath.read_text(encoding="utf-8")
     lines = content.strip().split("\n")
 
-    texts = []
+    entries: list[dict] = []
     i = 0
     while i < len(lines):
         line = lines[i].strip()
         # Skip sequence number (digit-only lines)
         if re.match(r"^\d+$", line):
             i += 1
-            # Skip timestamp line
+            # Parse timestamp line
+            start = 0.0
+            end = 0.0
             if i < len(lines) and "-->" in lines[i]:
+                parts = lines[i].strip().split(" --> ")
+                if len(parts) == 2:
+                    start = parse_timestamp(parts[0])
+                    end = parse_timestamp(parts[1])
                 i += 1
             # Read subtitle text (could be multi-line)
+            text_parts = []
             while i < len(lines) and lines[i].strip():
-                texts.append(lines[i].strip())
+                text_parts.append(lines[i].strip())
                 i += 1
+            text = " ".join(text_parts)
+            if text:
+                entries.append({"text": text, "start": start, "end": end})
         i += 1
 
-    return texts
+    return entries
 
 
-def deduplicate(texts: list[str]) -> list[str]:
-    """Deduplicate consecutive identical lines and return as list."""
-    if not texts:
+def deduplicate(entries: list[dict]) -> list[dict]:
+    """Deduplicate consecutive identical text, merging time spans."""
+    if not entries:
         return []
 
-    deduped = [texts[0]]
-    for t in texts[1:]:
-        if t != deduped[-1]:
-            deduped.append(t)
+    deduped = [entries[0].copy()]
+    for entry in entries[1:]:
+        if entry["text"] == deduped[-1]["text"]:
+            # Extend end time to cover the repeated entry
+            deduped[-1]["end"] = entry["end"]
+        else:
+            deduped.append(entry.copy())
 
     return deduped
 
@@ -155,9 +181,9 @@ def main():
             print(f"WARNING: No SRT file found for {video_id} ({title})", file=sys.stderr)
             continue
 
-        texts = parse_srt(srt_file)
-        lines = deduplicate(texts)
-        entry_count = len(texts)
+        entries = parse_srt(srt_file)
+        lines = deduplicate(entries)
+        entry_count = len(entries)
 
         results.append({
             "id": video_id,
