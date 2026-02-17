@@ -6,52 +6,86 @@ from datetime import date
 from pathlib import Path
 
 BASE_DIR = Path(__file__).parent
-DEPLOY_DIR = Path.home().parent / "ching_yi_ng_groupDir/ghq/github.com/cyng93/brain-training"
-DATA = json.loads((BASE_DIR / "transcripts.json").read_text(encoding="utf-8"))
+DEPLOY_DIR = BASE_DIR.parent.parent  # worktree root
+DATA = json.loads((BASE_DIR.parent / "transcripts.json").read_text(encoding="utf-8"))
 
-# Hand-crafted summaries for each video
+# Hand-crafted summaries for each video (to be filled during OCR phase)
 SUMMARIES = {
-    "1-1": "池田義博介紹自己從普通工程師到六屆日本記憶力冠軍的經歷，說明本課程旨在透過科學化的大腦訓練，全面提升記憶力、注意力、學習力等六大腦力。",
-    "1-2": "說明大腦的「神經可塑性」——無論年齡都能建立新的神經連結。課程以「自我控制」與「影像控制」為基礎，強化前額葉與海馬迴功能，提升六大認知能力。",
-    "2-1": "介紹正念冥想作為自我控制力的核心訓練，以及影像控制對記憶、專注、創造力的重要性。兩者都能鍛鍊前額葉皮質，是整門課程的能力基礎。",
-    "2-2": "解說大腦的記憶原理：海馬迴如何決定短期記憶是否轉為長期記憶。提出促進記憶的三大條件——記憶意願、情感連結、資訊加工（前額葉皮質的思考活動）。",
-    "2-3": "介紹認知心理學的兩大記憶策略：維持性複誦（適合短期或初階記憶）與精緻化（賦予意義、建立關聯、故事化、視覺化、用自己的話說明）。精緻化是本課程最重要的記憶概念。",
-    "3-1": "介紹池田式正念冥想法——結合慢呼吸（吸:吐 = 1:2）與數字影像想像，透過提升心率變異（HRV）來強化自我控制力與前額葉皮質功能。建議每日練習，從5分鐘開始逐步增至20分鐘。",
-    "3-2": "介紹「影像串流」訓練法：隨機選10個單字編成故事，邊想像影像邊出聲描述。同時訓練抽象化思考、想像力、語言表達與後設認知，全面鍛鍊前額葉皮質。進階版為不依靠單字自由延伸故事。",
-    "4-1": "說明「三循環速習法」的理論基礎：記憶會遺忘、複習的最佳時機是快要遺忘時、速度學習優先建立整體框架。透過回憶促進現象，先建立框架後個別理解會自動加深。",
-    "4-2": "三循環速習法的具體操作：以頁為區塊單位，按 a→a→b→a→b→c 的三循環順序推進學習。搭配檢查表維持動機與成就感，以閱讀為主、在理解不足處做記號，第二次複習後框架自動深化。",
-    "5-1": "說明「輸出」對記憶鞏固的重要性：主動回憶（Active Recall）比反覆閱讀更能建立可運用的知識網絡。一分鐘寫作法結合三循環速習法，形成完美的輸入-輸出學習循環。",
-    "5-2": "一分鐘寫作法的具體操作：選擇關鍵字、計時一分鐘、不停筆書寫。利用截止日期效應提升專注力，一分鐘不停筆為合格標準。搭配固定時間地點、降低門檻、記錄進度等技巧養成習慣。",
-    "6-1": "介紹「框架式閱讀法」：利用促發效應（先讀目錄、想像內容），建立資訊框架後再重複閱讀。強調動手閱讀（畫線、寫筆記）的神經科學效益，以及「以輸出為前提閱讀」的心態。",
-    "6-2": "介紹「PITA筆記法」：分為準備(P)、資訊記錄(I)、疑問想法(T)、解決(A)四區域。利用促發效應、蔡格尼克效應、生成效應等心理學原理，將工作記憶最大化用於思考，讓筆記成為知識資產。",
-    "7-1": "介紹「A4一張記憶法」：將A4紙分為四區——問題區（主動回想）、答案區（抽認卡式訓練）、意義化區（精緻化/左腦語言處理）、影像區（右腦視覺化）。透過雙重編碼理論同時強化記憶、思考力與想像力。",
-    "7-2": "探討創意的本質：靈感來自潛在記憶的重新組合，而非憑空產生。介紹預設模式網路（DMN）——大腦在放空狀態時活化，促進無意識記憶的重組，是產生創造性想法的關鍵腦內機制。",
-    "7-3": "介紹「不間斷書寫法」：暫時放鬆前額葉皮質的理性控制（暫時性去抑制），從潛在記憶中引出自由發想。規則是不停筆、不給人看，讓思考的混沌原始素材自然湧現，培養創造性思維。",
-    "8-1": "說明「未來記憶」的創造：利用圖像優勢效應與睡前記憶黃金時間，將目標以影像形式植入大腦。透過選擇性注意機制，潛意識會自動蒐集與目標相關的資訊。介紹SMART目標設定法。",
-    "8-2": "介紹目標達成的實踐策略：小步驟思維（萬里長城故事）、If-Then計劃法、替代強化、內在動機與自我決定理論（自主性、勝任感、關聯性）、認知偏誤的重新框架。四大力量：未來記憶、習慣機制、行為設計、思考為盟友。",
 }
 
-# YouTube video IDs (playlist: PLKInOIgV1wdJCO2OC14czXZlveaPXijL6)
-PLAYLIST_ID = "PLKInOIgV1wdJCO2OC14czXZlveaPXijL6"
+# YouTube video IDs (playlist: PLKInOIgV1wdJSa1C-eKlnSGiVQzaK72ko)
+PLAYLIST_ID = "PLKInOIgV1wdJSa1C-eKlnSGiVQzaK72ko"
 VIDEO_YT_IDS = {
-    "1-1": "3WKZ-94JoKw",
-    "1-2": "QVkI4dNmQuU",
-    "2-1": "tOnZW9NmHak",
-    "2-2": "504r4qrQJ8I",
-    "2-3": "cFuBPZac-oM",
-    "3-1": "a7i9szGURaE",
-    "3-2": "TI-Eemx3prQ",
-    "4-1": "56q2Yu8KbeE",
-    "4-2": "qoznIhhou18",
-    "5-1": "U7xJr9lM1QE",
-    "5-2": "QTyfviBvp-M",
-    "6-1": "f4-fTzyi9bQ",
-    "6-2": "f__Gy4W0CaQ",
-    "7-1": "GBVTpSLWoSc",
-    "7-2": "tlYRALjNjxg",
-    "7-3": "109ULwX8eCc",
-    "8-1": "QVzQGsZEEbA",
-    "8-2": "0JYrnaD7ACc",
+    # Chapter 0: 序
+    "0-1": "nDZo9zCZZyg",
+    # Chapter 1: 認識內耗
+    "1-1": "X4SjokXffRw",
+    "1-2": "MPyR_IOx5NM",
+    "1-3": "ACZtNCuOzlU",
+    "1-4": "RS3O7DTpsOE",
+    "1-5": "q6w7aKObIIw",
+    "1-6": "YRVyJ29OU48",
+    "1-7": "yEdgGeepnV4",
+    # Chapter 2: 辨識假我
+    "2-1": "TQeEM5Z9e_0",
+    "2-2": "_orxXyHY03g",
+    "2-3": "7NPIPputZA4",
+    "2-4": "91B5hTUhP-c",
+    "2-5": "zSKHROKXesI",
+    "2-6": "T3b-6Gpp6z0",
+    "2-7": "tjS3r1-nmxs",
+    "2-8": "Z-rybPPyx6U",
+    # Chapter 3: 深入來源
+    "3-1": "F5BuidrmBXQ",
+    "3-2-1": "fZfki_NaMO4",
+    "3-2-2": "JDNTugqk_zE",
+    "3-3-1": "6lRJe7U1iQ4",
+    "3-3-2": "Usyb9wYJNF0",
+    "3-4-1": "zTko6qagxa8",
+    "3-4-2": "tkWSw-FoG6s",
+    "3-5-1": "oCcpfdleB70",
+    "3-5-2": "x6-I6SD042Y",
+    "3-5-3": "H-DooYFdNTk",
+    "3-6-1": "TOpHsm1japE",
+    "3-6-2": "8jti90I7c70",
+    "3-6-3": "rT4QQvzkUeQ",
+    "3-7": "gxSELBCa_L0",
+    "3-8": "k-Y3WDTr9fc",
+    "3-9": "d8bnV45OdyQ",
+    "3-10": "pegut_8u0oM",
+    # Chapter 4: 情境練習
+    "4-1-1": "Tn9eiI4zTQg",
+    "4-1-2": "_Ur62F_dBwE",
+    "4-2-1": "AYFrmlshj1M",
+    "4-2-2": "56iuAqEpTl0",
+    "4-3-1": "hgwfvFS2t6s",
+    "4-3-2": "jWSffmh2cDk",
+    "4-4-1": "ltT1R6tHL7U",
+    "4-4-2": "EqNXub-v24I",
+    "4-5-1": "JZymzOSliXM",
+    "4-5-2": "76gEwEpROEk",
+    "4-6-1": "lJlfjmnAPio",
+    "4-6-2": "SRBj2cjgce0",
+    "4-6-3": "xpu4wM4sWes",
+    "4-7-1": "AZ_mrl_G5Aw",
+    "4-7-2": "fc6-pcXiz-Q",
+    # Chapter 5: 關係
+    "5-1": "X8sV-ywXWNU",
+    "5-2-1": "220bP1JGWBA",
+    "5-2-2": "v0BBSHcQYlA",
+    "5-3": "VGP9LQjvvEA",
+    "5-4-1": "GeEBwKJVCn0",
+    "5-4-2": "QGn5rGFRp5U",
+    "5-5-1": "nihqttODt-k",
+    "5-5-2": "3LguF_j0bVw",
+    # Chapter 6: 轉化
+    "6-1-1": "NtwV-p09DMw",
+    "6-1-2": "ovfo_cdX8YM",
+    "6-2-1": "8BejKL9rerY",
+    "6-2-2": "fM0MG4sFrn8",
+    "6-3": "gye5YkqxWAA",
+    "6-4": "DwQnZYaIBic",
+    "6-5": "dxbQNOdp74s",
 }
 
 
@@ -936,7 +970,7 @@ document.addEventListener('DOMContentLoaded', () => {{
 
 def main():
     html = generate_html()
-    html_path = DEPLOY_DIR / "科學的大腦鍛鍊法_transcript.html"
+    html_path = DEPLOY_DIR / "停止內耗_transcript.html"
     html_path.write_text(html, encoding="utf-8")
     print(f"Wrote {html_path} ({len(html):,} chars)")
 

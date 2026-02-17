@@ -5,7 +5,8 @@
 
 PREFIX="$1"
 TOTAL="$2"
-FDIR="/Users/ching_yi_ng_groupDir/ghq/github.com/ching-yi-ng_tmemu/basb/3.resource/科學的大腦鍛鍊法-subtitles/frames_visual"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+FDIR="$(cd "$SCRIPT_DIR/../.." && pwd)/src/subtitle_frames_for_ocr"
 BATCH=10
 GRID_NUM=1
 
